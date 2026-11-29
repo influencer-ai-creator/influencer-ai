@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "3d142eb4-d27f-4518-92e4-7c970f4685a5",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_3d142eb4_video_2449.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The actor came home and found her doing the housework on his set, in her maid outfit.\n\nConsider the dust—and everything else—handled. 😉✨\n\n#SitcomLife #MaidDuties #BehindTheScenes #SunnyDays #StayClean",
+  "next_time": 1796540400,
+  "storage": "release",
+  "threads_caption": "The actor came home and found her doing the housework on his set, in her maid outfit.\n\nConsider the dust—and everything else—handled.\n\n😉✨ #SitcomLife",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
