@@ -1,0 +1,40 @@
+{
+  "compte": "university",
+  "pub_id": "31ebb24a-78a6-4971-b09f-151eeed048d5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_04.jpg"
+  ],
+  "caption": "Me and the ESP-22 crew ⏳✨ Prof. Varga is making time travel feel manageable? Love this group so much. #Chronomancy #MadridMagic #SchoolDays",
+  "next_time": 1796570100,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_fb_reel_2637.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_story_slide_2637_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_31ebb24a_slide_2637_04.jpg"
+  ],
+  "threads_caption": "Me and the ESP-22 crew ⏳✨ Prof. Varga is making time travel feel manageable? Love this group so much.\n\n#Chronomancy",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
