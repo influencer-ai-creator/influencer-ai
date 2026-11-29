@@ -1,15 +1,15 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 28/11/2026 22:59:10
+✅ **Dernier run sans erreur** — 29/11/2026 03:41:09
 
 📦 **Total publiés historiquement :** 4495
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
 | :--- | :---: | :--- | :--- | :---: | :---: |
-| CYBERPUNK | **21** | 29/11 10:00 | 05/12 20:30 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b00507b8_video_2132.mp4' target='_blank'>🎬</a> |
-| GRACE_STORY | **9** | 29/11 11:15 | 02/12 21:15 | 4 j | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_0a2880bf_slide_195_01.jpg' width='50'> |
-| INFLUENCER | **21** | 29/11 08:00 | 05/12 21:00 | 7 j | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_e3582bd1_slide_2248_01.jpg' width='50'> |
-| SUNDRESS | **21** | 29/11 09:00 | 05/12 22:00 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_7fefb4b5_video_19592.mp4' target='_blank'>🎬</a> |
-| UNIVERSITY | **21** | 29/11 11:00 | 05/12 21:30 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_dcec37de_video_2643.mp4' target='_blank'>🎬</a> |
+| CYBERPUNK | **21** | 29/11 10:00 | 05/12 20:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b00507b8_video_2132.mp4' target='_blank'>🎬</a> |
+| GRACE_STORY | **9** | 29/11 11:15 | 02/12 21:15 | 3 j | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_0a2880bf_slide_195_01.jpg' width='50'> |
+| INFLUENCER | **21** | 29/11 08:00 | 05/12 21:00 | 6 j | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_e3582bd1_slide_2248_01.jpg' width='50'> |
+| SUNDRESS | **21** | 29/11 09:00 | 05/12 22:00 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_7fefb4b5_video_19592.mp4' target='_blank'>🎬</a> |
+| UNIVERSITY | **21** | 29/11 11:00 | 05/12 21:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_dcec37de_video_2643.mp4' target='_blank'>🎬</a> |
 
