@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "c6fba463-958e-4146-8322-89057cfbe0de",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c6fba463_video_2355.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "That tall, brooding guy from the latest A24 hit just stopped me in my tracks. \n\nI’m actually hyperventilating right now, how did this just happen?! 😭✨\n\nShould I just move to Greece permanently or is that too much to ask?\n\n#Santorini",
+  "next_time": 1796587200,
+  "storage": "release",
+  "threads_caption": "That tall, brooding guy from the latest A24 hit just stopped me in my tracks. \n\nI’m actually hyperventilating right now, how did this just happen?! 😭✨\n\nShould I just move to Greece permanently or is that too much to ask?\n\n#Santorini",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
