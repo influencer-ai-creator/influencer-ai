@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "66843337-a39b-4033-b5c7-0b3e12f00c92",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_66843337_video_2295.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just doing a quick scan of the bridge integrity... then some local decided to get a bit too handsy. A quick pulse-wave later, he’s history. Stay safe out there. 🌃✨ #CyberCity #PulseLife #CityVibes",
+  "next_time": 1796547600,
+  "storage": "release",
+  "threads_caption": "Just doing a quick scan of the bridge integrity... then some local decided to get a bit too handsy. A quick pulse-wave later, he’s history. Stay safe out there.\n\n🌃✨ #CyberCity",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}

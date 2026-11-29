@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "01be29c8-570c-4bbe-a41e-e4892a6762da",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_01be29c8_video_2166.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just another commute to the stars.\nMy skin routine can't handle the altitude changes. 💅✨\nWhat's your go-to look for a night out in the void?",
+  "next_time": 1796585400,
+  "storage": "release",
+  "threads_caption": "Just another commute to the stars.\nMy skin routine can't handle the altitude changes. 💅✨\nWhat's your go-to look for a night out in the void?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
