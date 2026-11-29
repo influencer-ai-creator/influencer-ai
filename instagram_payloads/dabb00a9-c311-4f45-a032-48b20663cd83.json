@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "dabb00a9-c311-4f45-a032-48b20663cd83",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_dabb00a9_video_19672.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Still reeling from that... I didn't expect her to be so bold. My heart is still racing. 💖✨ #Prague #Unexpected #StreetMagic",
+  "next_time": 1796567400,
+  "storage": "release",
+  "threads_caption": "Still reeling from that... I didn't expect her to be so bold. My heart is still racing.\n\n💖✨ #Prague",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
