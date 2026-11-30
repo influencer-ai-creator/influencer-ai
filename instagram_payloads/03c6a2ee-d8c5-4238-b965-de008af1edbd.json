@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "03c6a2ee-d8c5-4238-b965-de008af1edbd",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_03c6a2ee_video_2141.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The city is crying tonight.\nIt’s a cold, heavy soak that clings to everything. 🌧️💧\nDo you prefer the rain or the lights?",
+  "next_time": 1796634000,
+  "storage": "release",
+  "threads_caption": "The city is crying tonight.\nIt’s a cold, heavy soak that clings to everything. 🌧️💧\nDo you prefer the rain or the lights?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
