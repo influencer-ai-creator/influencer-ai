@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "faeb9781-2206-4a06-aab7-a3e0b509bc08",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_faeb9781_video_19667.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I knew exactly what he wanted when he reached for that button. 😉 A little surprise to make his day... and maybe mine too. ✨ \n\nTag a friend who would press the button! \n#warehousefinds #surprise #livingdoll",
+  "next_time": 1796677200,
+  "storage": "release",
+  "threads_caption": "I knew exactly what he wanted when he reached for that button. 😉 A little surprise to make his day... and maybe mine too. ✨ \n\nTag a friend who would press the button!\n\n#warehousefinds",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
