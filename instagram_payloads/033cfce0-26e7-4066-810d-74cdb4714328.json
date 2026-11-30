@@ -1,0 +1,43 @@
+{
+  "compte": "influencer",
+  "pub_id": "033cfce0-26e7-4066-810d-74cdb4714328",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_05.jpg"
+  ],
+  "caption": "Isabella here, just soaking up every drop of this tropical glow and feeling completely unstoppable. There is something about the warm sun on my skin that makes everything feel just right. 🌴 #tulumvibes #islandlife #travelgram",
+  "next_time": 1796673600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_fb_reel_2312.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_story_slide_2312_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_033cfce0_slide_2312_05.jpg"
+  ],
+  "threads_caption": "Isabella here, just soaking up every drop of this tropical glow and feeling completely unstoppable. There is something about the warm sun on my skin that makes everything feel just right.\n\n🌴 #tulumvibes",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
