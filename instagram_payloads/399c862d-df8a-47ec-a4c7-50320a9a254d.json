@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "399c862d-df8a-47ec-a4c7-50320a9a254d",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_399c862d_video_2327.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "just another quick errand before coffee ☕ #milan #laundryday #outfit",
+  "next_time": 1796736600,
+  "storage": "release",
+  "threads_caption": "just another quick errand before coffee\n\n☕ #milan",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
