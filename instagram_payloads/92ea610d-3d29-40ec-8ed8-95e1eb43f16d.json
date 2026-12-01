@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "92ea610d-3d29-40ec-8ed8-95e1eb43f16d",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_92ea610d_video_2752.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "literally just happened lol\nprof's reaction is everything 🧊😭\nshould i tell him or just let him stay like that?",
+  "next_time": 1796724000,
+  "storage": "release",
+  "threads_caption": "literally just happened lol\nprof's reaction is everything 🧊😭\nshould i tell him or just let him stay like that?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
