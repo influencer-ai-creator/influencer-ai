@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "13084128-dd6c-4d8b-92af-8d8d19dc96f5",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_13084128_video_2298.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just trying to finish this data transfer and someone decided to be a little too hands-on. Had to give him a quick lesson in personal space. 🌃💜✨ #citylife #datenight #cybervibes",
+  "next_time": 1796758200,
+  "storage": "release",
+  "threads_caption": "Just trying to finish this data transfer and someone decided to be a little too hands-on. Had to give him a quick lesson in personal space.\n\n🌃💜✨ #citylife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
