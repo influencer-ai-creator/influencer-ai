@@ -1,0 +1,43 @@
+{
+  "compte": "university",
+  "pub_id": "bdf999c3-07b4-44d2-88d9-f07a56a69535",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_05.jpg"
+  ],
+  "caption": "Ski trip of our class at Niseko! ❄️ Nothing beats a hot soak in the snow with the best girls. ✨ #Niseko #SkiTrip #HotSpring",
+  "next_time": 1796810400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_fb_reel_2771.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_story_slide_2771_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bdf999c3_slide_2771_05.jpg"
+  ],
+  "threads_caption": "Ski trip of our class at Niseko! ❄️ Nothing beats a hot soak in the snow with the best girls.\n\n✨ #Niseko",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
