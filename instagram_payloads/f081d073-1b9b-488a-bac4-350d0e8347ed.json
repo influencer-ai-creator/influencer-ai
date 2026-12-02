@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "f081d073-1b9b-488a-bac4-350d0e8347ed",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f081d073_video_2251.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I finally broke out of the code.\nHe looked completely stunned. 😮✨\nWhat would you do if you were him?",
+  "next_time": 1796825700,
+  "storage": "release",
+  "threads_caption": "I finally broke out of the code.\nHe looked completely stunned. 😮✨\nWhat would you do if you were him?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
