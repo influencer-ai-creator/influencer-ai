@@ -1,0 +1,31 @@
+{
+  "compte": "grace_story",
+  "pub_id": "37b243cf-7585-4692-8d74-9808657145ae",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_02.jpg"
+  ],
+  "caption": "the official end of my art history degree era. 🍷\n\nfinally trading my textbooks for a slow afternoon in the vineyard. no more deadlines, just cheese and wine. feeling very free today.",
+  "next_time": 1796490900,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_fb_reel_213.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_story_slide_213_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_02.jpg"
+  ],
+  "threads_caption": "the official end of my art history degree era. 🍷\n\nfinally trading my textbooks for a slow afternoon in the vineyard. no more deadlines, just cheese and wine. feeling very free today.",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  }
+}
