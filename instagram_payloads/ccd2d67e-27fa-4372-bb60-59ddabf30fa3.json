@@ -1,0 +1,16 @@
+{
+  "compte": "grace_story",
+  "pub_id": "ccd2d67e-27fa-4372-bb60-59ddabf30fa3",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_ccd2d67e_video_210.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "coffee first. the coast is calling.\n\noff to the hunter valley today. 🌊✨",
+  "next_time": 1796459400,
+  "storage": "release",
+  "threads_caption": "coffee first. the coast is calling.\n\noff to the hunter valley today. 🌊✨",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  }
+}
