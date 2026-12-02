@@ -15,5 +15,15 @@
       8
     ],
     "timezone": ""
-  }
+  },
+  "instagram_tried": true,
+  "done": {
+    "facebook": true,
+    "threads": true
+  },
+  "attempts": {},
+  "fetch_wait_since": {
+    "facebook_story": 1796196411
+  },
+  "threads_media_id": "18119196332021071"
 }
