@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "55f1bd1b-0da0-4b0c-a9ee-2aa891bf859b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_55f1bd1b_video_2291.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I thought I was just sharing a playlist... then everything changed. 🌃\n\nMy heart is still racing and my face is burning. 💜✨\n\n#elevatedplatform #citylights",
+  "next_time": 1796893200,
+  "storage": "release",
+  "threads_caption": "I thought I was just sharing a playlist... then everything changed. 🌃\n\nMy heart is still racing and my face is burning.\n\n💜✨ #elevatedplatform",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
