@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "20211878-eeeb-46d0-becc-55df4b9da6a6",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_20211878_video_2482.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Caught him recording while I was just trying to show him the paperwork. 😉✨ #officevibes #caughtin4k #workday",
+  "next_time": 1796886000,
+  "storage": "release",
+  "threads_caption": "Caught him recording while I was just trying to show him the paperwork.\n\n😉✨ #officevibes",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
