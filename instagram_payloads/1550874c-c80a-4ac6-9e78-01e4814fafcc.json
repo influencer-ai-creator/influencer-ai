@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "1550874c-c80a-4ac6-9e78-01e4814fafcc",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1550874c_video_2469.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Honestly? I don't want the pizza. I just wanted to see you.\n\nHe’s definitely going to have a hard time getting his bike back tonight. 😂✨\n\n#madridnights #latehustle #unexpected",
+  "next_time": 1796932800,
+  "storage": "release",
+  "threads_caption": "Honestly? I don't want the pizza. I just wanted to see you.\n\nHe’s definitely going to have a hard time getting his bike back tonight.\n\n😂✨ #madridnights",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
