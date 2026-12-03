@@ -1,0 +1,17 @@
+{
+  "compte": "grace_story",
+  "pub_id": "cdafc575-ed76-4657-bf63-255f7e43af3e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_cdafc575_video_219.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "the shift from vineyard vibes to the ocean.\ntrying to soak up every bit of the view before we hit the city. 🌊",
+  "next_time": 1796562900,
+  "storage": "release",
+  "threads_caption": "the shift from vineyard vibes to the ocean.\ntrying to soak up every bit of the view before we hit the city. 🌊",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  },
+  "story_only": true
+}
