@@ -1,0 +1,16 @@
+{
+  "compte": "grace_story",
+  "pub_id": "441c6ce7-57bc-41bc-b219-4354bd2128b3",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_441c6ce7_slide_217_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "home at last.\n\nfirst evening of being a graduate.\n\nhunter valley was a dream, but there’s nothing like the ocean view from my balcony. \n\nno plans for tomorrow, which is exactly what i need.",
+  "next_time": 1796578200,
+  "storage": "release",
+  "threads_caption": "home at last.\n\nfirst evening of being a graduate.\n\nhunter valley was a dream, but there’s nothing like the ocean view from my balcony. \n\nno plans for tomorrow, which is exactly what i need.",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  }
+}
