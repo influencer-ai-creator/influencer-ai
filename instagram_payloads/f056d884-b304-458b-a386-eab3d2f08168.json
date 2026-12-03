@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "f056d884-b304-458b-a386-eab3d2f08168",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f056d884_video_2314.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I told him I didn't actually want the food tonight.\n\nHis face was priceless when I pulled him inside. 🌃💜✨\n\n#citylights #nightvibes #lateorder #nightlife",
+  "next_time": 1796931000,
+  "storage": "release",
+  "threads_caption": "I told him I didn't actually want the food tonight.\n\nHis face was priceless when I pulled him inside.\n\n🌃💜✨ #citylights",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
