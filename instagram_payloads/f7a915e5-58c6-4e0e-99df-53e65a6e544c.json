@@ -1,0 +1,17 @@
+{
+  "compte": "grace_story",
+  "pub_id": "f7a915e5-58c6-4e0e-99df-53e65a6e544c",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_f7a915e5_slide_218_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "no more deadlines.\n\njust me, a massive mug of coffee, and the ocean. my first morning as a graduate and the \"no plans\" energy is hitting different. it's nice to just be still for a bit. ✨",
+  "next_time": 1796637600,
+  "storage": "release",
+  "threads_caption": "no more deadlines.\n\njust me, a massive mug of coffee, and the ocean. my first morning as a graduate and the \"no plans\" energy is hitting different. it's nice to just be still for a bit. ✨",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  },
+  "story_only": true
+}
