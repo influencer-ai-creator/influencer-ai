@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "afef389f-216d-4838-9032-767c3230ff79",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_afef389f_video_19354.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Sipping on the flavors of Istanbul as the sun begins to dip. This view is almost as sweet as the tea. ☕️✨ #IstanbulVibes #TravelGram #GoldenHour",
+  "next_time": 1796999400,
+  "storage": "release",
+  "threads_caption": "Sipping on the flavors of Istanbul as the sun begins to dip. This view is almost as sweet as the tea.\n\n☕️✨ #IstanbulVibes",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
