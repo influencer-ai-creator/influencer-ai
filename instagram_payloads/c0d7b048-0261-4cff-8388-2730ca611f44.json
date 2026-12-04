@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "c0d7b048-0261-4cff-8388-2730ca611f44",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_c0d7b048_video_19506.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Feeling the Mediterranean breeze in all its glory. 🇮🇹✨ #PortofinoVibes #SummerStateOfMind",
+  "next_time": 1796976000,
+  "storage": "release",
+  "threads_caption": "Feeling the Mediterranean breeze in all its glory.\n\n🇮🇹✨ #PortofinoVibes",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
