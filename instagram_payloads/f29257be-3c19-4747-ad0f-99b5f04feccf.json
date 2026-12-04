@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "f29257be-3c19-4747-ad0f-99b5f04feccf",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f29257be_video_2692.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Can you pinpoint the exact moment a thought becomes a physical action? She asked that and then... honestly, my brain just short-circuited. I can't remember a single word after that. #neuroscience #lecturehall #distracted",
+  "next_time": 1797021000,
+  "storage": "release",
+  "threads_caption": "Can you pinpoint the exact moment a thought becomes a physical action? She asked that and then... honestly, my brain just short-circuited. I can't remember a single word after that.\n\n#neuroscience",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
