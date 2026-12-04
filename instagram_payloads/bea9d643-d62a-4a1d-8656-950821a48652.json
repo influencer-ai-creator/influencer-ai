@@ -1,0 +1,40 @@
+{
+  "compte": "influencer",
+  "pub_id": "bea9d643-d62a-4a1d-8656-950821a48652",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_04.jpg"
+  ],
+  "caption": "I’ve been trying out so many different new jobs today and I honestly loved every second of it! Which one of these vibes do you think I should keep for real? Tell me your favorite from 1 to 5! ✨💖",
+  "next_time": 1796995800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_fb_reel_2480.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_story_slide_2480_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bea9d643_slide_2480_04.jpg"
+  ],
+  "threads_caption": "I’ve been trying out so many different new jobs today and I honestly loved every second of it! Which one of these vibes do you think I should keep for real? Tell me your favorite from 1 to 5! ✨💖",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
