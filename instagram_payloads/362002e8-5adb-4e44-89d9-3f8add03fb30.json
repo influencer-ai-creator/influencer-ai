@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "362002e8-5adb-4e44-89d9-3f8add03fb30",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_362002e8_video_2174.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I really need to stop trying to see what’s under this.\nIt’s staying exactly where it is for now 🙄.\nWhat would you wear to this party?",
+  "next_time": 1796979600,
+  "storage": "release",
+  "threads_caption": "I really need to stop trying to see what’s under this.\nIt’s staying exactly where it is for now 🙄.\nWhat would you wear to this party?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
