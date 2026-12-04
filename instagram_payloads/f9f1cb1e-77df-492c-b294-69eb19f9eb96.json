@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "f9f1cb1e-77df-492c-b294-69eb19f9eb96",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_f9f1cb1e_video_19468.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The serpent's light is just... hypnotic. It dances through the halls like it owns them. ✨🐍 #CastleMagic #EtherealVibes",
+  "next_time": 1797022800,
+  "storage": "release",
+  "threads_caption": "The serpent's light is just... hypnotic. It dances through the halls like it owns them.\n\n✨🐍 #CastleMagic",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
