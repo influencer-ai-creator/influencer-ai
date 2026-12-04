@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "ece1cc0c-319e-40f3-b3ff-704c76e50378",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_ece1cc0c_video_2102.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Living in the future doesn't mean the city maintenance is actually automated.\nI thought I could just give this bin a little nudge to wake it up, but now it's basically trying to launch itself into orbit. 🗑️💥\nTell me I’m not the only one who tried this?",
+  "next_time": 1796998500,
+  "storage": "release",
+  "threads_caption": "Living in the future doesn't mean the city maintenance is actually automated.\nI thought I could just give this bin a little nudge to wake it up, but now it's basically trying to launch itself into orbit. 🗑️💥\nTell me I’m not the only one who tried this?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
