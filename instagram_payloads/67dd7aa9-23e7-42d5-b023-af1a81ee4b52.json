@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "67dd7aa9-23e7-42d5-b023-af1a81ee4b52",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_67dd7aa9_video_2819.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I told him I wasn't even hungry for the pizza...\n\n...but I definitely wanted the company. 😉✨\n\n#studentlife #universitynights #partyvibes #frenchtown",
+  "next_time": 1797002100,
+  "storage": "release",
+  "threads_caption": "I told him I wasn't even hungry for the pizza...\n\n...but I definitely wanted the company.\n\n😉✨ #studentlife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
