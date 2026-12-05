@@ -1,11 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 05/12/2026 18:04:51
-
-## ⚠️ Avertissements (best effort, non bloquants)
-
-- `grace_story: Facebook 37b243cf-7585-4692-8d74-9808657145ae -> FB rupload (reel) → HTTP 422 : {"debug_info": {"retriable": false, "type": "FileUrlProcessingError", "message": "Unable to fetch media from URL, got status code: 404 Not Found"}}`
-- `grace_story: Threads 37b243cf-7585-4692-8d74-9808657145ae -> Conteneur Slide 1 (IMAGE, texte 0 octets) → HTTP 400 : {"message": "An unknown error occurred", "code": 1, "type": "OAuthException", "error_subcode": 2207052, "is_transient": false, "error_user_msg": "The media could not be fetched from this URI: https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_37b243cf_slide_213_01.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating", "error_user_title": "Media download has failed. The media URI doesn't meet our requirements.", "fbtrace_id": "Abgov0ttroMAhckrulWj4Nz"}`
+✅ **Dernier run sans erreur** — 05/12/2026 18:12:04
 
 📦 **Total publiés historiquement :** 4590
 
