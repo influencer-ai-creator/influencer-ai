@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "a80812dc-4c4e-4350-9754-2056b8ffc6e1",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_a80812dc_video_19441.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The Italian sun feels different today... 🇮🇹✨ #PositanoVibes #TravelDiary",
+  "next_time": 1797085800,
+  "storage": "release",
+  "threads_caption": "The Italian sun feels different today...\n\n🇮🇹✨ #PositanoVibes",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
