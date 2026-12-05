@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "9be68169-e7e2-41a2-90b3-6d6dd31418d2",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9be68169_video_2700.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Gravity is more of a suggestion than a rule today.\nMy professor still thinks I’m just \"testing the limits\" of the curriculum 🌪️🚀.\nWho else is breaking the flight safety guidelines this morning?",
+  "next_time": 1797088500,
+  "storage": "release",
+  "threads_caption": "Gravity is more of a suggestion than a rule today.\nMy professor still thinks I’m just \"testing the limits\" of the curriculum 🌪️🚀.\nWho else is breaking the flight safety guidelines this morning?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
