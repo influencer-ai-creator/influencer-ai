@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b2080b80-e351-472e-83f6-00c92e10bc77",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b2080b80_video_19735.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "First day at the records office and I already feel like the new paperwork. The tile, the plant by the counter, the coffee machine — everything felt like a little summer set, and I am taking the compliment. 🌸✨\n#FirstDay #OfficeSummer",
+  "next_time": 1797062400,
+  "storage": "release",
+  "threads_caption": "First day at the records office and I already feel like the new paperwork. The tile, the plant by the counter, the coffee machine — everything felt like a little summer set, and I am taking the compliment.\n\n🌸✨ #FirstDay",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
