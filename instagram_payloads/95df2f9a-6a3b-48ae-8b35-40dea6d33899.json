@@ -15,5 +15,17 @@
       11
     ],
     "timezone": ""
-  }
+  },
+  "instagram_tried": true,
+  "instagram_media_id": "18123383423003145",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "fetch_wait_since": {
+    "facebook": 1796503039
+  },
+  "threads_media_id": "17909237724356558"
 }

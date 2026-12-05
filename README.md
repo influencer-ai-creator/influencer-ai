@@ -1,6 +1,10 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 05/12/2026 20:08:40
+✅ **Dernier run sans erreur** — 05/12/2026 20:37:51
+
+## ⚠️ Avertissements (best effort, non bloquants)
+
+- `university: Facebook 95df2f9a-6a3b-48ae-8b35-40dea6d33899 -> médias lisibles, échec côté Meta, reprise au prochain run : FB rupload (reel) → HTTP 500 : {"debug_info": {"retriable": false, "type": "ProcessingFailedError", "message": "{\"success\":false,\"error\":{\"message\":\"unknown error\"}}"}}`
 
 📦 **Total publiés historiquement :** 4593
 
