@@ -1,0 +1,28 @@
+{
+  "compte": "grace_story",
+  "pub_id": "353b0219-82c4-4a5a-b05f-8da942ae11e2",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_slide_226_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_slide_226_01.jpg"
+  ],
+  "caption": "the degree is officially done.\n\ncelebratory dinner with sienna in surry hills tonight to mark the end of my art history studies. finally finished with the degree and i’m officially retired from the library. 🥂✨",
+  "next_time": 1796848200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_slide_226_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_slide_226_01.jpg"
+  ],
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_story_slide_226_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_353b0219_slide_226_01.jpg"
+  ],
+  "threads_caption": "the degree is officially done.\n\ncelebratory dinner with sienna in surry hills tonight to mark the end of my art history studies. finally finished with the degree and i’m officially retired from the library. 🥂✨",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  },
+  "story_only": true
+}
