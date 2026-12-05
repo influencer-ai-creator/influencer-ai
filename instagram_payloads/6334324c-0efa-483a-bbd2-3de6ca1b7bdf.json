@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "6334324c-0efa-483a-bbd2-3de6ca1b7bdf",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_6334324c_video_19449.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The energy here is heavy. ⚡️ Just caught a glimpse of the neural-sync calibration... it's a trip. 😉 #NeoCity #2093Vibes #CyberPulse",
+  "next_time": 1797109200,
+  "storage": "release",
+  "threads_caption": "The energy here is heavy. ⚡️ Just caught a glimpse of the neural-sync calibration... it's a trip.\n\n😉 #NeoCity",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
