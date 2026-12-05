@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "7366677c-1370-4574-917b-6f1baaa31c6e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_7366677c_video_2156.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Tuesday morning tech is testing my patience.\nThe city really thinks it's being helpful today 🙄💨.\nWhich one of you has had a drone malfunction in your face this week?",
+  "next_time": 1797103800,
+  "storage": "release",
+  "threads_caption": "Tuesday morning tech is testing my patience.\nThe city really thinks it's being helpful today 🙄💨.\nWhich one of you has had a drone malfunction in your face this week?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
