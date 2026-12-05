@@ -27,5 +27,18 @@
     "delay_hours": 5.0,
     "quiet_hours": null,
     "timezone": ""
+  },
+  "instagram_tried": true,
+  "fetch_wait_since": {},
+  "alerted": {
+    "instagram": true,
+    "facebook": true,
+    "threads": true
+  },
+  "done": {},
+  "attempts": {
+    "instagram": 1,
+    "facebook": 1,
+    "threads": 1
   }
 }
