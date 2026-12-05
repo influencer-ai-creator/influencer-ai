@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "ced45933-b2a4-4888-80bf-5c25edc9e654",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_ced45933_video_2353.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I couldn't resist pulling my favorite oversized sweater away just to show you what's hidden underneath.\n\nThat look at the end says it all... 😉✨\n\n#BarcelonaStyle #SweaterWeather #Confidence #StyleSecret",
+  "next_time": 1797082200,
+  "storage": "release",
+  "threads_caption": "I couldn't resist pulling my favorite oversized sweater away just to show you what's hidden underneath.\n\nThat look at the end says it all...\n\n😉✨ #BarcelonaStyle",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
