@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "77ce56da-4f76-4b96-b9aa-46ae16a446f0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_77ce56da_video_2236.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Lara Croft.\nOne snap of the fingers and the adventure officially begins! 🏺✨\n\n#Petra #Adventure #Travel #LaraCroft",
+  "next_time": 1797105600,
+  "storage": "release",
+  "threads_caption": "Lara Croft.\nOne snap of the fingers and the adventure officially begins!\n\n🏺✨ #Petra",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
