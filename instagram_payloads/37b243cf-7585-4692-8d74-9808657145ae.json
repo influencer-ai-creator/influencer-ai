@@ -31,14 +31,17 @@
   "instagram_tried": true,
   "fetch_wait_since": {},
   "alerted": {
-    "instagram": true,
     "facebook": true,
     "threads": true
   },
-  "done": {},
+  "done": {
+    "instagram": true
+  },
   "attempts": {
     "instagram": 1,
-    "facebook": 1,
-    "threads": 1
-  }
+    "facebook": 2,
+    "threads": 2,
+    "instagram_story": 1
+  },
+  "instagram_media_id": "18112924084902590"
 }
