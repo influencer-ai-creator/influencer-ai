@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "910c10c4-5df4-4b1d-930e-e3c6fd841ce4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_910c10c4_video_2624.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I can't believe I left my phone recording in the back of the hall. I just saw what happened after everyone left... I'm actually shaking. #universitylife #caughtoncamera #lecturehall",
+  "next_time": 1797107400,
+  "storage": "release",
+  "threads_caption": "I can't believe I left my phone recording in the back of the hall. I just saw what happened after everyone left... I'm actually shaking.\n\n#universitylife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
