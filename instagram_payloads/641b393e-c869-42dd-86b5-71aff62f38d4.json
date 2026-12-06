@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "641b393e-c869-42dd-86b5-71aff62f38d4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_641b393e_video_2807.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My mirror has started playing tricks on me during my cleaning routine.\nI think it’s trying to tell me my laundry is overdue. 🧹✨\nHas your reflection ever tried to start a conversation?",
+  "next_time": 1797174900,
+  "storage": "release",
+  "threads_caption": "My mirror has started playing tricks on me during my cleaning routine.\nI think it’s trying to tell me my laundry is overdue. 🧹✨\nHas your reflection ever tried to start a conversation?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
