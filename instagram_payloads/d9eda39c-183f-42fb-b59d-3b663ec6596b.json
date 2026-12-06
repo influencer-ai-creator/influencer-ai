@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "d9eda39c-183f-42fb-b59d-3b663ec6596b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_d9eda39c_video_2211.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "They told me the water was freezing, but they didn't mention the view was this breathtaking. 🏔️ Caught in my own little alpine secret, but I think I like being discovered. ✨ \n\n#DolomitesItaly #AlpineEscape #HiddenLagoon #MountainVibes #WildSwimming #TravelInspo",
+  "next_time": 1797168600,
+  "storage": "release",
+  "threads_caption": "They told me the water was freezing, but they didn't mention the view was this breathtaking. 🏔️ Caught in my own little alpine secret, but I think I like being discovered.\n\n✨ #DolomitesItaly",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
