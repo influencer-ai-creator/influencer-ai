@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "2be89f15-0d91-4422-b692-e7829313afd2",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_2be89f15_video_2696.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "did anyone else see that?\n\nshe almost took my eyebrows off 💀\n\nwho else thinks she’s gonna do that again tomorrow?",
+  "next_time": 1797156000,
+  "storage": "release",
+  "threads_caption": "did anyone else see that?\n\nshe almost took my eyebrows off 💀\n\nwho else thinks she’s gonna do that again tomorrow?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
