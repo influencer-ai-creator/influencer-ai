@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "fbfcb161-bb84-4f2a-92e9-624ed4f6ffc0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fbfcb161_video_2275.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Maybe the city is finally breaking him. 🌃💜✨",
+  "next_time": 1797190200,
+  "storage": "release",
+  "threads_caption": "Maybe the city is finally breaking him. 🌃💜✨",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
