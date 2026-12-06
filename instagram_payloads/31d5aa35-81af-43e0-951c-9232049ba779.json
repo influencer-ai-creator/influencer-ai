@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "31d5aa35-81af-43e0-951c-9232049ba779",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_31d5aa35_video_19684.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Well, that was definitely not the \"casual\" entrance I had planned!\nI'm still laughing about that little wardrobe malfunction ☀️ 🌸 ✨",
+  "next_time": 1797195600,
+  "storage": "release",
+  "threads_caption": "Well, that was definitely not the \"casual\" entrance I had planned!\nI'm still laughing about that little wardrobe malfunction ☀️ 🌸 ✨",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
