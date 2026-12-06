@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "dab663df-bb05-4348-8423-ce1a5ebab41a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_dab663df_video_2521.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "at a crowded rooftop cocktail terrace — and the second she caught the zoom and turned back to her friend\nguessing you were giving her the funniest story of the night 🍹\nwhat do you think she was saying?\n#rooftoollife #cocktails #nightout #friendsnight #summermemories",
+  "next_time": 1797145200,
+  "storage": "release",
+  "threads_caption": "at a crowded rooftop cocktail terrace — and the second she caught the zoom and turned back to her friend\nguessing you were giving her the funniest story of the night 🍹\nwhat do you think she was saying?\n\n#rooftoollife",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
