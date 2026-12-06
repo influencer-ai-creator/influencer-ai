@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "fe958d1a-5b3a-4822-b028-79807b2d66f8",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fe958d1a_video_2260.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Maybe try a real hobby next time, kid.",
+  "next_time": 1797171300,
+  "storage": "release",
+  "threads_caption": "Maybe try a real hobby next time, kid.",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
