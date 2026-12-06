@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "08f9095d-57b3-4d10-8fe1-e38d66b8193d",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_08f9095d_video_2725.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I just had to kiss her. She was so captivating mid-lecture that I couldn't help myself. She was completely stunned for a second, but then she just melted into it and kissed me back. I'm still shaking.",
+  "next_time": 1797193800,
+  "storage": "release",
+  "threads_caption": "I just had to kiss her. She was so captivating mid-lecture that I couldn't help myself. She was completely stunned for a second, but then she just melted into it and kissed me back. I'm still shaking.",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
