@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "09cd8bb8-03c4-4f24-ab48-12e6c11ef524",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_09cd8bb8_video_2334.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just heading out to grab a coffee like this.\n\nThat little look I gave him before I left... 😏✨\n\n#MadridNights #StyleInspo #MadridStyle #OOTD",
+  "next_time": 1797192000,
+  "storage": "release",
+  "threads_caption": "Just heading out to grab a coffee like this.\n\nThat little look I gave him before I left...\n\n😏✨ #MadridNights",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
