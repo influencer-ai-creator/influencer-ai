@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "c425682d-8b2f-41df-b580-f4bff713c51a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_c425682d_video_19652.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just getting some fruit. 🍋✨ #summerwalk #berlinlife",
+  "next_time": 1797148800,
+  "storage": "release",
+  "threads_caption": "Just getting some fruit.\n\n🍋✨ #summerwalk",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
