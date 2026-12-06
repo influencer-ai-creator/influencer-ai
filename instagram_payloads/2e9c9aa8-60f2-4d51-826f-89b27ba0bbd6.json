@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "2e9c9aa8-60f2-4d51-826f-89b27ba0bbd6",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_2e9c9aa8_video_2138.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just another night dodging the scanners.\nMy neighbors probably think I'm a ghost at this point 🏎️💨.\nWhat’s your go-to escape route?",
+  "next_time": 1797152400,
+  "storage": "release",
+  "threads_caption": "Just another night dodging the scanners.\nMy neighbors probably think I'm a ghost at this point 🏎️💨.\nWhat’s your go-to escape route?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
