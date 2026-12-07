@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "0b28ee6c-3130-4fad-9028-96e860d40ec5",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_0b28ee6c_video_2531.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Fell asleep on a stranger’s shoulder and woke up to him filming, so obviously I recovered with zero dignity. Seat: comfy. Plot twist: adorable. ✈️✨\n#travelstories #planecapades #sunlitchaos",
+  "next_time": 1797231600,
+  "storage": "release",
+  "threads_caption": "Fell asleep on a stranger’s shoulder and woke up to him filming, so obviously I recovered with zero dignity. Seat: comfy. Plot twist: adorable.\n\n✈️✨ #travelstories",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
