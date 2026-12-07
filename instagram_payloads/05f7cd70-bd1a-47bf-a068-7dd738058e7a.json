@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "05f7cd70-bd1a-47bf-a068-7dd738058e7a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_05f7cd70_video_19632.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just finished a little quest for a kind traveler! The reward he gave me was honestly such a treat. ✨💖 #SevilleAdventures #QuestComplete",
+  "next_time": 1797282000,
+  "storage": "release",
+  "threads_caption": "Just finished a little quest for a kind traveler! The reward he gave me was honestly such a treat.\n\n✨💖 #SevilleAdventures",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
