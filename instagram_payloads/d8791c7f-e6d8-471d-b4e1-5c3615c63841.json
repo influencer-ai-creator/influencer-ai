@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "d8791c7f-e6d8-471d-b4e1-5c3615c63841",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_d8791c7f_video_2372.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was just trying to show you guys the view of the Colosseum when the guy who literally saved the multiverse walked right past me. He actually stopped, gave me this look of pure 'wow,' and then tapped my shoulder. 🫠\n\nI’m actually shaking right now.\n\nWould you have been able to act normal if he asked for a selfie?\n\n#Rome",
+  "next_time": 1797255000,
+  "storage": "release",
+  "threads_caption": "I was just trying to show you guys the view of the Colosseum when the guy who literally saved the multiverse walked right past me. He actually stopped, gave me this look of pure 'wow,' and then tapped my shoulder. 🫠\n\nI’m actually shaking right now.\n\nWould you have been able to act normal if he asked for a selfie?\n\n#Rome",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
