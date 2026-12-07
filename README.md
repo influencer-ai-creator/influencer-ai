@@ -1,6 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 07/12/2026 15:21:57
+✅ **Dernier run sans erreur** — 07/12/2026 15:34:09
 
 ## ⚠️ Avertissements (best effort, non bloquants)
 
