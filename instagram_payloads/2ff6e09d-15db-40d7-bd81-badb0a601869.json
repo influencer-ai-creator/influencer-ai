@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "2ff6e09d-15db-40d7-bd81-badb0a601869",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_2ff6e09d_video_2341.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Fell asleep on a stranger's shoulder at altitude and woke up holding a press conference. 🌃 He was filming the whole thing, and I'm choosing to be proud. 💜 What's your excuse when the plane lands? ✨",
+  "next_time": 1797238800,
+  "storage": "release",
+  "threads_caption": "Fell asleep on a stranger's shoulder at altitude and woke up holding a press conference. 🌃 He was filming the whole thing, and I'm choosing to be proud. 💜 What's your excuse when the plane lands? ✨",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
