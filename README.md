@@ -1,6 +1,10 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 07/12/2026 14:38:39
+✅ **Dernier run sans erreur** — 07/12/2026 15:21:57
+
+## ⚠️ Avertissements (best effort, non bloquants)
+
+- `university: Threads ad100d12-3c3a-4dea-9e2b-0e5bf0f22111 -> médias lisibles, échec côté Meta, reprise au prochain run : échec signalé`
 
 📦 **Total publiés historiquement :** 4620
 
