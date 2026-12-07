@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "0ddd8de9-3be9-449b-8ea9-6b57f94cce55",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0ddd8de9_video_2754.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "my heart nearly stopped when she caught my eye, i had to hide so fast. did she know i was watching? 😳 #quantummechanics #lecturehall",
+  "next_time": 1797280200,
+  "storage": "release",
+  "threads_caption": "my heart nearly stopped when she caught my eye, i had to hide so fast. did she know i was watching?\n\n😳 #quantummechanics",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
