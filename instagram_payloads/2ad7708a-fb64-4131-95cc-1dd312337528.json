@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "2ad7708a-fb64-4131-95cc-1dd312337528",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_2ad7708a_video_2862.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "One snap of my fingers and my hat grew a whole corkscrew tower, and the paper stars at its tip started to orbit ✨ I spent all week on the look and one small gesture on the magic — the moment the spire caught the spotlight I forgot my own name 🎩📚 Walking back up that catwalk was the best kind of nervous 🍂 #fashionshow #schoolofmagic #witchcore #runwaylife",
+  "next_time": 1797242400,
+  "storage": "release",
+  "threads_caption": "One snap of my fingers and my hat grew a whole corkscrew tower, and the paper stars at its tip started to orbit ✨ I spent all week on the look and one small gesture on the magic — the moment the spire caught the spotlight I forgot my own name 🎩📚 Walking back up that catwalk was the best kind of nervous\n\n🍂 #fashionshow",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
