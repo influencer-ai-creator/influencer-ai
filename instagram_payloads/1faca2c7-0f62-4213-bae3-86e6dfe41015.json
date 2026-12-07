@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "1faca2c7-0f62-4213-bae3-86e6dfe41015",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1faca2c7_video_2224.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Standing on the very edge of the world, literally. Just me, the wind, and the glittering lights of Dubai 500 meters below. \n\nMy heart is racing faster than the elevator did to get me up here! Vertigo is a choice, and I'm choosing the view. 🏙️✨\n\n#DubaiSkyline #HighAltitude #CityLights #AdrenalineRush #SkyHigh",
+  "next_time": 1797278400,
+  "storage": "release",
+  "threads_caption": "Standing on the very edge of the world, literally. Just me, the wind, and the glittering lights of Dubai 500 meters below. \n\nMy heart is racing faster than the elevator did to get me up here! Vertigo is a choice, and I'm choosing the view.\n\n🏙️✨ #DubaiSkyline",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
