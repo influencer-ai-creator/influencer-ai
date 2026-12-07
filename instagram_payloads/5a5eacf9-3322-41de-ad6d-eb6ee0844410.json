@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "5a5eacf9-3322-41de-ad6d-eb6ee0844410",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5a5eacf9_video_19744.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Walking for this collection in this look — sculpted pleats, tide-polished shells, and a runway that felt made for a night like this. ☀️\nThe turn at the end of the runway landed perfectly, and I felt the applause follow me back 🌸 ✨\n#runway #fashionweek #modeloffduty",
+  "next_time": 1797235200,
+  "storage": "release",
+  "threads_caption": "Walking for this collection in this look — sculpted pleats, tide-polished shells, and a runway that felt made for a night like this. ☀️\nThe turn at the end of the runway landed perfectly, and I felt the applause follow me back\n\n🌸 ✨ #runway",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
