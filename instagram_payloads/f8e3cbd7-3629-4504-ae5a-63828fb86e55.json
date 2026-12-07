@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "f8e3cbd7-3629-4504-ae5a-63828fb86e55",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f8e3cbd7_video_2024.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "...",
+  "next_time": 1797276600,
+  "storage": "release",
+  "threads_caption": "...",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
