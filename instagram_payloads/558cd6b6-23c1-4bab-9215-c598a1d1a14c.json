@@ -13,5 +13,11 @@
     "quiet_hours": null,
     "timezone": ""
   },
-  "story_only": true
+  "story_only": true,
+  "fetch_wait_since": {
+    "instagram_story": 1796658673,
+    "facebook_story": 1796658674
+  },
+  "done": {},
+  "attempts": {}
 }
