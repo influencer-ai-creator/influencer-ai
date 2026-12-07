@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "b5559a97-d617-4041-87ab-09d0fe5ecce7",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_b5559a97_video_2731.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "pov: our pyromancy prof is having a rough tuesday\ni think i saw it try to eat the chalkboard lol 💀\nanyone else's class was this chaotic?",
+  "next_time": 1797261300,
+  "storage": "release",
+  "threads_caption": "pov: our pyromancy prof is having a rough tuesday\ni think i saw it try to eat the chalkboard lol 💀\nanyone else's class was this chaotic?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
