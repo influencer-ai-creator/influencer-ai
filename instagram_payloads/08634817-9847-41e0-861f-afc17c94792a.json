@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "08634817-9847-41e0-861f-afc17c94792a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_08634817_video_2337.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Okay, the cyan scan sweeping over me at the end of the runway was the moment I wanted 🌃✨ The laser line caught every little light in the look, and I let it flash with me, laughing into the glare 💜\n\nOne sharp turn back over my shoulder, and the shutters and applause hit right on time 📸\n\n#nightshow #runway #citylights #fashionweek #neon",
+  "next_time": 1797257700,
+  "storage": "release",
+  "threads_caption": "Okay, the cyan scan sweeping over me at the end of the runway was the moment I wanted 🌃✨ The laser line caught every little light in the look, and I let it flash with me, laughing into the glare 💜\n\nOne sharp turn back over my shoulder, and the shutters and applause hit right on time\n\n📸 #nightshow",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
