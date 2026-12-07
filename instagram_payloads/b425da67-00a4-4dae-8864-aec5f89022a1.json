@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b425da67-00a4-4dae-8864-aec5f89022a1",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b425da67_video_19447.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Marrakech magic is hitting different today. ✨ Just letting the warm breeze and this view take over. 🧡 #MarrakechMagic #TravelVibes #GoldenHour",
+  "next_time": 1797258600,
+  "storage": "release",
+  "threads_caption": "Marrakech magic is hitting different today. ✨ Just letting the warm breeze and this view take over.\n\n🧡 #MarrakechMagic",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
