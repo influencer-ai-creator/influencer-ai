@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "8227e94f-5b36-4bf2-9e3a-7a8d53f55463",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_8227e94f_video_2264.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Still watching my home burn from the stars.",
+  "next_time": 1797344100,
+  "storage": "release",
+  "threads_caption": "Still watching my home burn from the stars.",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
