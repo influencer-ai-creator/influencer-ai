@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "4f16279c-cc71-468b-ad8f-51d5e8165fc4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_4f16279c_video_2398.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just vibing in the market until some guy tried to interrupt my moment. One snap and he’s literally reaching for the stars. ✨😉 #MarrakechMarket #MoroccoTravel #TravelVibes",
+  "next_time": 1797364800,
+  "storage": "release",
+  "threads_caption": "Just vibing in the market until some guy tried to interrupt my moment. One snap and he’s literally reaching for the stars.\n\n✨😉 #MarrakechMarket",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
