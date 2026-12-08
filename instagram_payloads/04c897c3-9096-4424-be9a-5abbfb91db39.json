@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "04c897c3-9096-4424-be9a-5abbfb91db39",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_04c897c3_video_2205.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Even in 2093, technology still finds ways to humble us.\nMy jacket is now officially \"steam-pressed\" (by accident). 💨😅\nTell me your most embarrassing tech fail!",
+  "next_time": 1797325200,
+  "storage": "release",
+  "threads_caption": "Even in 2093, technology still finds ways to humble us.\nMy jacket is now officially \"steam-pressed\" (by accident). 💨😅\nTell me your most embarrassing tech fail!",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
