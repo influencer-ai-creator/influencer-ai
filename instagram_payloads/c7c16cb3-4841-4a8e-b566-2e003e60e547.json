@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "c7c16cb3-4841-4a8e-b566-2e003e60e547",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c7c16cb3_video_2115.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just greasing the gears while the world spins by.\nMy hands are filthy but the view is impeccable 🛠️✨\nWhat would you do if you were this high up?",
+  "next_time": 1797363000,
+  "storage": "release",
+  "threads_caption": "Just greasing the gears while the world spins by.\nMy hands are filthy but the view is impeccable 🛠️✨\nWhat would you do if you were this high up?",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      10
+    ],
+    "timezone": ""
+  }
+}
