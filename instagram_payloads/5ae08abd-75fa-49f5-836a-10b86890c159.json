@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "5ae08abd-75fa-49f5-836a-10b86890c159",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5ae08abd_video_19597.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i honestly have no idea what just happened with my mirror... 😳\n\n#glitch #mirrormagic",
+  "next_time": 1797345000,
+  "storage": "release",
+  "threads_caption": "i honestly have no idea what just happened with my mirror...\n\n😳 #glitch",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}

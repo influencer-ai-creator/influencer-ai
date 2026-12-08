@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "9e71c5ce-d267-4b62-98ad-cb8b409ba6e8",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_9e71c5ce_video_2215.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Found my secret paradise today. 🌿✨ Some places are just too beautiful for words. #secretspot #travelgoals #naturelovers #wanderlust #adventure #vibe",
+  "next_time": 1797341400,
+  "storage": "release",
+  "threads_caption": "Found my secret paradise today. 🌿✨ Some places are just too beautiful for words.\n\n#secretspot",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}

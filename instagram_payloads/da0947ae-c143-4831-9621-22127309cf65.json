@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "da0947ae-c143-4831-9621-22127309cf65",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_da0947ae_video_2766.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger on campus just gave me a little quest... I think the reward might be worth the effort! ✨😉 #SorbonneLife #QuestReward",
+  "next_time": 1797347700,
+  "storage": "release",
+  "threads_caption": "A stranger on campus just gave me a little quest... I think the reward might be worth the effort!\n\n✨😉 #SorbonneLife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}

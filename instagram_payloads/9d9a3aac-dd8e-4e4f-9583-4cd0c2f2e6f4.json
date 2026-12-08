@@ -1,0 +1,40 @@
+{
+  "compte": "university",
+  "pub_id": "9d9a3aac-dd8e-4e4f-9583-4cd0c2f2e6f4",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_04.jpg"
+  ],
+  "caption": "It's your girl here! I'm having such a hard time picking a look for my next move. Help me out! Which skin should I pick? 1-5?\n\n#UniversityLife #GamingVibes #CharacterSelect",
+  "next_time": 1797328800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_fb_reel_2762.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_story_slide_2762_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9d9a3aac_slide_2762_04.jpg"
+  ],
+  "threads_caption": "It's your girl here! I'm having such a hard time picking a look for my next move. Help me out! Which skin should I pick? 1-5?\n\n#UniversityLife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}

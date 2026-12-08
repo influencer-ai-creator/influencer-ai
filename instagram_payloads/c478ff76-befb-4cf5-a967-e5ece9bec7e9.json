@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "c478ff76-befb-4cf5-a967-e5ece9bec7e9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_c478ff76_video_19235.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Finding my own private 🌴 paradise today. #Tulum #BeachVibes #MexicoTravel #TravelInfluencer #IslandLife #SummerStyle #OOTD #TropicalParadise #BeachDay #Wanderlust",
+  "next_time": 1797321600,
+  "storage": "release",
+  "threads_caption": "Finding my own private 🌴 paradise today.\n\n#Tulum",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      0,
+      9
+    ],
+    "timezone": ""
+  }
+}
