@@ -1,10 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 08/12/2026 15:22:36
-
-## ⚠️ Avertissements (best effort, non bloquants)
-
-- `university: Story Instagram f3ee0d1e-f842-40cd-b4b6-a79e8976303f -> limité par Meta, reprise au prochain run : Erreur publication Story vidéo (code 500) : {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AzutMR_QS6Np1SPaXv373XF'}}`
+✅ **Dernier run sans erreur** — 08/12/2026 16:01:26
 
 📦 **Total publiés historiquement :** 4636
 
