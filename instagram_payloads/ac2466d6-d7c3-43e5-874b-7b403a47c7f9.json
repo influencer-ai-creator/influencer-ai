@@ -1,0 +1,37 @@
+{
+  "compte": "university",
+  "pub_id": "ac2466d6-d7c3-43e5-874b-7b403a47c7f9",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_03.jpg"
+  ],
+  "caption": "Caught my prof being a literal goddess during Quantum Physics today. 😩😭 Which pic is the winner? 1, 2, 3 or 4? \n\n#campuslife #physics #queen #universityvibes",
+  "next_time": 1797366600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_fb_reel_2727.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_story_slide_2727_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ac2466d6_slide_2727_03.jpg"
+  ],
+  "threads_caption": "Caught my prof being a literal goddess during Quantum Physics today. 😩😭 Which pic is the winner? 1, 2, 3 or 4?\n\n#campuslife",
+  "schedule": {
+    "delay_hours": 5.25,
+    "quiet_hours": [
+      22,
+      11
+    ],
+    "timezone": ""
+  }
+}
