@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "ff49b57e-73d3-481a-9e53-8c3e006cb327",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_ff49b57e_video_2527.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The stage fan had one job: make my whole look fly, and I had to hold the moment together while the front row clicked away ✨ Hair everywhere, grin locked, total runway chaos.\nThen the little turn—back view, over-the-shoulder goodbye, yes please 😌✨ #RunwayMoment #ModelWalk #FanChaos",
+  "next_time": 1797318000,
+  "storage": "release",
+  "threads_caption": "The stage fan had one job: make my whole look fly, and I had to hold the moment together while the front row clicked away ✨ Hair everywhere, grin locked, total runway chaos.\nThen the little turn—back view, over-the-shoulder goodbye, yes please\n\n😌✨ #RunwayMoment",
+  "schedule": {
+    "delay_hours": 6.5,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
