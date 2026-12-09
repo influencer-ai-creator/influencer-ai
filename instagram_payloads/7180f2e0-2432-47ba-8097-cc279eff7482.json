@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "7180f2e0-2432-47ba-8097-cc279eff7482",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_7180f2e0_video_19635.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "In Bansko, Bulgaria, a kind local just handed me a cup of hot chocolate! ☀️ It’s so cozy here. 🌸 ✨\n\n#Bansko",
+  "next_time": 1797449400,
+  "storage": "release",
+  "threads_caption": "In Bansko, Bulgaria, a kind local just handed me a cup of hot chocolate! ☀️ It’s so cozy here.\n\n🌸 ✨ #Bansko",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
