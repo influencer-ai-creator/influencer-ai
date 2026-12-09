@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "930b3cbe-60af-4668-a9cc-bd3b0b61ce87",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_930b3cbe_video_2802.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A guy from another class caught us off guard with a snowball! ❄️ We had to retaliate, obviously. 📚✨\n#universitylife #snowday #wintervibes",
+  "next_time": 1797422400,
+  "storage": "release",
+  "threads_caption": "A guy from another class caught us off guard with a snowball! ❄️ We had to retaliate, obviously.\n\n📚✨ #universitylife",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
