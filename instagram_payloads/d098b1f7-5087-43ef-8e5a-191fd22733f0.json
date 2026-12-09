@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "d098b1f7-5087-43ef-8e5a-191fd22733f0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_d098b1f7_video_19643.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just enjoying a quiet moment in the garden and this guy thought he could be handsy. Not on my watch. ✨ ☀️ #PalaceGarden #MagicMoments",
+  "next_time": 1797418800,
+  "storage": "release",
+  "threads_caption": "Just enjoying a quiet moment in the garden and this guy thought he could be handsy. Not on my watch.\n\n✨ ☀️ #PalaceGarden",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
