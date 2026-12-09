@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "95b8a6c1-1245-4cc1-b757-2f68f5470e03",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_95b8a6c1_video_2179.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i just found this clip my friend sent me of us at the subterranean repair hub, and i remember the moment i felt someone looking at me.\nshe was probably telling me about the new chip she got 🦾\nwhat do you think she was saying?",
+  "next_time": 1797408000,
+  "storage": "release",
+  "threads_caption": "i just found this clip my friend sent me of us at the subterranean repair hub, and i remember the moment i felt someone looking at me.\nshe was probably telling me about the new chip she got 🦾\nwhat do you think she was saying?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
