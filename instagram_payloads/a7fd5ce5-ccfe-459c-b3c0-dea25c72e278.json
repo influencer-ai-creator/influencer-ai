@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "a7fd5ce5-ccfe-459c-b3c0-dea25c72e278",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a7fd5ce5_video_2475.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A total stranger just walked up to me in the shop and asked if I’d try on something for his wife... 😳\n\nIt ended up being the most hilarious and unexpected way to start a conversation! 😂✨\n\n#shoppingday #londonlife #unexpectedmoments",
+  "next_time": 1797415200,
+  "storage": "release",
+  "threads_caption": "A total stranger just walked up to me in the shop and asked if I’d try on something for his wife... 😳\n\nIt ended up being the most hilarious and unexpected way to start a conversation!\n\n😂✨ #shoppingday",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
