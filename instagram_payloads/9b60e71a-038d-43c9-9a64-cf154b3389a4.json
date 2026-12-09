@@ -1,0 +1,40 @@
+{
+  "compte": "university",
+  "pub_id": "9b60e71a-038d-43c9-9a64-cf154b3389a4",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_04.jpg"
+  ],
+  "caption": "My students and I have traveled through every age of magic, from the first fires to the neon future. 📚🍂✨ Which era did they look best in? Tell me the slide number! #magicuniversity #historyofmagic #timeTravel",
+  "next_time": 1797453000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_fb_reel_2805.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_story_slide_2805_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b60e71a_slide_2805_04.jpg"
+  ],
+  "threads_caption": "My students and I have traveled through every age of magic, from the first fires to the neon future. 📚🍂✨ Which era did they look best in? Tell me the slide number!\n\n#magicuniversity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
