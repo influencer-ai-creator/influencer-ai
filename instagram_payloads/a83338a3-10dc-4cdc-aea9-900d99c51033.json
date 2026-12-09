@@ -1,0 +1,34 @@
+{
+  "compte": "influencer",
+  "pub_id": "a83338a3-10dc-4cdc-aea9-900d99c51033",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_02.jpg"
+  ],
+  "caption": "We’re in Vietnam for a game: one spot, one pose, and each of us takes a turn! ✨ Who holds the pose best? Tell us by her photo number! \n\n#VietnamTravel #HaGiangLoop #TravelBesties #GoldenHour",
+  "next_time": 1797444000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_fb_reel_2346.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_story_slide_2346_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_a83338a3_slide_2346_02.jpg"
+  ],
+  "threads_caption": "We’re in Vietnam for a game: one spot, one pose, and each of us takes a turn! ✨ Who holds the pose best? Tell us by her photo number!\n\n#VietnamTravel",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
