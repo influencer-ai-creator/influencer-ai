@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "549f21ac-a247-478c-a9ac-fc465f6538f8",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_549f21ac_video_2175.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just another shift in the gardens. #hydroponics #citylife",
+  "next_time": 1797438600,
+  "storage": "release",
+  "threads_caption": "Just another shift in the gardens.\n\n#hydroponics",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
