@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "9014639b-ccfa-4c9c-8f85-08d1beb19b3b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_9014639b_video_19719.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I think I caught you watching something else... maybe I should give you a private tour of the file. 😉✨\n\n#officehumor #workday",
+  "next_time": 1797505200,
+  "storage": "release",
+  "threads_caption": "I think I caught you watching something else... maybe I should give you a private tour of the file.\n\n😉✨ #officehumor",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
