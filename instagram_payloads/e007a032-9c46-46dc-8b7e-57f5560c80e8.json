@@ -1,0 +1,31 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "e007a032-9c46-46dc-8b7e-57f5560c80e8",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_slide_2305_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_slide_2305_01.jpg"
+  ],
+  "caption": "Found a quiet spot above the noise to catch my breath. The air tastes like ozone tonight. Which one do you like better, 1 or 2? 🌃 💜 ✨",
+  "next_time": 1797525000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_slide_2305_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_slide_2305_01.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_fb_reel_2305.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_story_slide_2305_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e007a032_slide_2305_01.jpg"
+  ],
+  "threads_caption": "Found a quiet spot above the noise to catch my breath. The air tastes like ozone tonight. Which one do you like better, 1 or 2? 🌃 💜 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
