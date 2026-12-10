@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "f98b2d5b-721a-4c7a-83de-fcea2d86aa46",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f98b2d5b_video_2836.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I noticed a colleague was recording our session while I was going over the student's research. I think I'll need to keep him more focused on the data next time. 📚✨ #AcademicLife #Research #MarineBiology",
+  "next_time": 1797508800,
+  "storage": "release",
+  "threads_caption": "I noticed a colleague was recording our session while I was going over the student's research. I think I'll need to keep him more focused on the data next time.\n\n📚✨ #AcademicLife",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
