@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "b332c9cb-12d3-42a7-a6e8-bc56f7a78ff8",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b332c9cb_video_2322.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I told him I just wanted to see him again.\n\nHe stayed for a bit, and the noodles were actually pretty good. 🌃💜✨\n\n#CyberCity #NightVibes #LateNightDelivery",
+  "next_time": 1797611400,
+  "storage": "release",
+  "threads_caption": "I told him I just wanted to see him again.\n\nHe stayed for a bit, and the noodles were actually pretty good.\n\n🌃💜✨ #CyberCity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
