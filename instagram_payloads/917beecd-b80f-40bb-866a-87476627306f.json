@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "917beecd-b80f-40bb-866a-87476627306f",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_917beecd_video_2454.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was literally just trying to enjoy the sunset and then... 🤯\nMy heart is still racing, but I have to admit, I’m not complaining! 💃✨\n#BarcelonaVibes #UnexpectedMoments #GothicQuarter",
+  "next_time": 1797501600,
+  "storage": "release",
+  "threads_caption": "I was literally just trying to enjoy the sunset and then... 🤯\nMy heart is still racing, but I have to admit, I’m not complaining!\n\n💃✨ #BarcelonaVibes",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
