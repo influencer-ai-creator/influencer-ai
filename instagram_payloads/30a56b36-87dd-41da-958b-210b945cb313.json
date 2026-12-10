@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "30a56b36-87dd-41da-958b-210b945cb313",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_30a56b36_video_2318.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A complete stranger just approached me in the boutique and asked if I'd try on something for him...\n\nWell, I suppose I'm a very helpful neighbor now. 🌃💜✨\n\n#cybercity #nightlife #urbanvibes",
+  "next_time": 1797580800,
+  "storage": "release",
+  "threads_caption": "A complete stranger just approached me in the boutique and asked if I'd try on something for him...\n\nWell, I suppose I'm a very helpful neighbor now.\n\n🌃💜✨ #cybercity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
