@@ -1,0 +1,37 @@
+{
+  "compte": "university",
+  "pub_id": "0fe04b36-f452-4a84-8233-4ad9ceb52053",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_03.jpg"
+  ],
+  "caption": "It’s a chilly winter evening at our school, but the bath is perfectly hot thanks to our latest spell. 📚🍂✨ So cozy. #magiclife #winterbath",
+  "next_time": 1797539400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_fb_reel_2803.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_story_slide_2803_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0fe04b36_slide_2803_03.jpg"
+  ],
+  "threads_caption": "It’s a chilly winter evening at our school, but the bath is perfectly hot thanks to our latest spell. 📚🍂✨ So cozy.\n\n#magiclife",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
