@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b5c7b715-77c8-41c5-a177-ff55c98aa37e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b5c7b715_video_19717.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just borrowed a ride and lost the cops. 🌴✨\n\n#GTA6 #GTAVI #GTA",
+  "next_time": 1797535800,
+  "storage": "release",
+  "threads_caption": "Just borrowed a ride and lost the cops.\n\n🌴✨ #GTA6",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
