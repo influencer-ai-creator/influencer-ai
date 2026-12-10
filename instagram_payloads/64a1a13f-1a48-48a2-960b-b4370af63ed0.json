@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "64a1a13f-1a48-48a2-960b-b4370af63ed0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_64a1a13f_video_2236.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "This commute is getting more extreme every night, but I'm just trying to focus.\n\n🚆💨\n\nAnyone else find it impossible to multitask on the high-line?",
+  "next_time": 1797494400,
+  "storage": "release",
+  "threads_caption": "This commute is getting more extreme every night, but I'm just trying to focus.\n\n🚆💨\n\nAnyone else find it impossible to multitask on the high-line?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
