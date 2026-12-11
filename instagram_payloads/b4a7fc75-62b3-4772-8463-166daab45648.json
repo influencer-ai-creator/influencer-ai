@@ -1,0 +1,40 @@
+{
+  "compte": "influencer",
+  "pub_id": "b4a7fc75-62b3-4772-8463-166daab45648",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_04.jpg"
+  ],
+  "caption": "I've been trying out so many new jobs today and I'm having the best time! ☀️ Which of these vibes should I keep as my main one? Let me know your favorite number below! ✨ #newadventures #worklife",
+  "next_time": 1797616800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_fb_reel_2483.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_story_slide_2483_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b4a7fc75_slide_2483_04.jpg"
+  ],
+  "threads_caption": "I've been trying out so many new jobs today and I'm having the best time! ☀️ Which of these vibes should I keep as my main one? Let me know your favorite number below!\n\n✨ #newadventures",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
