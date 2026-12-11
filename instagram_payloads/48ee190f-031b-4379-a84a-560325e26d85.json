@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "48ee190f-031b-4379-a84a-560325e26d85",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_48ee190f_video_2854.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "First day, and the teachers' room treated my micro skirt like it had applied for a staff position. Very formal, very brave, very me 📚 🍂 ✨ #FirstDay #TeachersRoom",
+  "next_time": 1797595200,
+  "storage": "release",
+  "threads_caption": "First day, and the teachers' room treated my micro skirt like it had applied for a staff position. Very formal, very brave, very me\n\n📚 🍂 ✨ #FirstDay",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
