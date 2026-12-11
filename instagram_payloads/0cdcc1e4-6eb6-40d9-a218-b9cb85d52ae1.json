@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "0cdcc1e4-6eb6-40d9-a218-b9cb85d52ae1",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0cdcc1e4_video_2867.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "ok so I walked past her on purpose\nshe grabbed my collar in front of everyone and my brain just left 💀 miss teacher is relentless\nwho do we think she's actually going for 👀 put your bets in the comments",
+  "next_time": 1797625800,
+  "storage": "release",
+  "threads_caption": "ok so I walked past her on purpose\nshe grabbed my collar in front of everyone and my brain just left 💀 miss teacher is relentless\nwho do we think she's actually going for 👀 put your bets in the comments",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
