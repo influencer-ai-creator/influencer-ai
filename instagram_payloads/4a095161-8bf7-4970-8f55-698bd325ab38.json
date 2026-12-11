@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "4a095161-8bf7-4970-8f55-698bd325ab38",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_4a095161_video_19758.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Under the mistletoe at the Christmas market, a stranger pointed up, and somehow I ended up kissing him like a holiday plot twist. Then the snow made a tiny silver bell right beside us, which felt like the market itself approving the chaos ✨🎄\n#MunichChristmasMarket #Marienplatz",
+  "next_time": 1797591600,
+  "storage": "release",
+  "threads_caption": "Under the mistletoe at the Christmas market, a stranger pointed up, and somehow I ended up kissing him like a holiday plot twist. Then the snow made a tiny silver bell right beside us, which felt like the market itself approving the chaos\n\n✨🎄 #MunichChristmasMarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
