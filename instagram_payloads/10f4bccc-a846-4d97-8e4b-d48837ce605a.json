@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "10f4bccc-a846-4d97-8e4b-d48837ce605a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_10f4bccc_video_19691.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I still can't believe she actually did that... 😮 One second we're just strolling through Rome, and the next, she's literally stealing my breath away. So bold. 🌸✨ #RomeDiaries #UnexpectedKiss #SummerStyle",
+  "next_time": 1797622200,
+  "storage": "release",
+  "threads_caption": "I still can't believe she actually did that... 😮 One second we're just strolling through Rome, and the next, she's literally stealing my breath away. So bold.\n\n🌸✨ #RomeDiaries",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
