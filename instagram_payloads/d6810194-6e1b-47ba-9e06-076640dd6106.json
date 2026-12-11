@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "d6810194-6e1b-47ba-9e06-076640dd6106",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_d6810194_video_2532.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Under the mistletoe, a stranger made a holiday plot twist out of thin air, and I leaned into the drama ✨🎄\nIt ended with a bold market kiss, a dazed stranger, and me returning to my mulled wine like the main character I am ☕❄️\n#MistletoeKiss #PragueChristmasMarket #ChristmasMarket #WinterVibes",
+  "next_time": 1797588000,
+  "storage": "release",
+  "threads_caption": "Under the mistletoe, a stranger made a holiday plot twist out of thin air, and I leaned into the drama ✨🎄\nIt ended with a bold market kiss, a dazed stranger, and me returning to my mulled wine like the main character I am\n\n☕❄️ #MistletoeKiss",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
