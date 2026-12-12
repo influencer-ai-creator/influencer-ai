@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "d61471ee-4c26-4c9b-ad6f-4abd87b29544",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_d61471ee_video_19754.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was picking up a warm mulled wine at the Christkindlesmarkt when someone tried to crowd my sparkle. I gave a playful little shimmy, flicked the wand, and turned the whole nuisance into clear ice. Nothing I could not handle. ❄️✨ #ChristmasMarket #Nuremberg #WinterHoliday #MagicMoment",
+  "next_time": 1797678000,
+  "storage": "release",
+  "threads_caption": "I was picking up a warm mulled wine at the Christkindlesmarkt when someone tried to crowd my sparkle. I gave a playful little shimmy, flicked the wand, and turned the whole nuisance into clear ice. Nothing I could not handle.\n\n❄️✨ #ChristmasMarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
