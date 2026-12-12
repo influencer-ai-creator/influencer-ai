@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "b2f6f537-d0b8-4e86-ab3c-f3ec0348143b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b2f6f537_video_2331.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He didn't just press the button; he actually wanted to feel my heartbeat.\n\nHe looked absolutely mesmerized, like he'd finally found what he was looking for 🫠\n\n#SeoulBoutique #BoxedSurprise #MidnightMagic",
+  "next_time": 1797703200,
+  "storage": "release",
+  "threads_caption": "He didn't just press the button; he actually wanted to feel my heartbeat.\n\nHe looked absolutely mesmerized, like he'd finally found what he was looking for\n\n🫠 #SeoulBoutique",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
