@@ -1,0 +1,40 @@
+{
+  "compte": "university",
+  "pub_id": "8850f8e6-af88-4dd9-a8cb-c4504bf7fba5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_04.jpg"
+  ],
+  "caption": "My week in five suits in Utrecht. 👗✨ I wanted to show you a different side of my campus life. Which day was the best dressed? #UtrechtUniversity #AcademicStyle #SuitGame #UniversityLife",
+  "next_time": 1797681600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_fb_reel_2704.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_story_slide_2704_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_8850f8e6_slide_2704_04.jpg"
+  ],
+  "threads_caption": "My week in five suits in Utrecht. 👗✨ I wanted to show you a different side of my campus life. Which day was the best dressed?\n\n#UtrechtUniversity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
