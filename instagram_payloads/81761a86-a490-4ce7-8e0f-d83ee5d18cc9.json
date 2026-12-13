@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "81761a86-a490-4ce7-8e0f-d83ee5d18cc9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_81761a86_video_19757.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was only reaching for spiced cider when a stranger stopped under the mistletoe. ✨\n\nIt ended with a dazed visitor, a satisfied little grin from me, and the snow sparkling like it had plans of its own. ❄️\n\n#Striezelmarkt #Dresden #ChristmasMarket",
+  "next_time": 1797764400,
+  "storage": "release",
+  "threads_caption": "I was only reaching for spiced cider when a stranger stopped under the mistletoe. ✨\n\nIt ended with a dazed visitor, a satisfied little grin from me, and the snow sparkling like it had plans of its own.\n\n❄️ #Striezelmarkt",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
