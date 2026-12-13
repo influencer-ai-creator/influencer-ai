@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "de3d7712-35f9-4370-9f92-1923e8194cab",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_de3d7712_video_2533.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Mulled wine, snow in my hair, red velvet that I absolutely do not regret 😌✨ Then a man decided to be extra loud in my space and shove snow onto my counter — so I waved the candy-cane wand and iced him into a very still, very polite snow sculpture 🎄☃️ Nothing happened, I just refilled my cup and stayed for the lights. #ChristmasMarket #Nuremberg #WinterWonderland #FrostBite",
+  "next_time": 1797760800,
+  "storage": "release",
+  "threads_caption": "Mulled wine, snow in my hair, red velvet that I absolutely do not regret 😌✨ Then a man decided to be extra loud in my space and shove snow onto my counter — so I waved the candy-cane wand and iced him into a very still, very polite snow sculpture 🎄☃️ Nothing happened, I just refilled my cup and stayed for the lights.\n\n#ChristmasMarket",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
