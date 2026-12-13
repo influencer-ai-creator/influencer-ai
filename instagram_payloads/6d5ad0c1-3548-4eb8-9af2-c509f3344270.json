@@ -1,0 +1,40 @@
+{
+  "compte": "university",
+  "pub_id": "6d5ad0c1-3548-4eb8-9af2-c509f3344270",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_04.jpg"
+  ],
+  "caption": "I’m honestly obsessed with EGY-42. Professor Amira is a total queen and her lectures are everything! ✨\n\n#geomancy #citadel_of_sands #magicschool",
+  "next_time": 1797768000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_fb_reel_2674.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_story_slide_2674_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6d5ad0c1_slide_2674_04.jpg"
+  ],
+  "threads_caption": "I’m honestly obsessed with EGY-42. Professor Amira is a total queen and her lectures are everything!\n\n✨ #geomancy",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
