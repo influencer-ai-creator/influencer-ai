@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "0f7cd67d-15dd-4a74-b183-b3315e4e663c",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_0f7cd67d_video_2549.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "They said don’t touch the big red button. My finger had other plans ☀️👀 #donttouchit #temptation #instadaily",
+  "next_time": 1797847200,
+  "storage": "release",
+  "threads_caption": "They said don’t touch the big red button. My finger had other plans\n\n☀️👀 #donttouchit",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
