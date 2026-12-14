@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "aea81742-811d-4090-8034-ec711f50ee5b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_aea81742_video_19773.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The sign said do not touch, and I touched anyway. Oops 🌸✨ #doNotTouch #oops #guilty #holidaymood",
+  "next_time": 1797850800,
+  "storage": "release",
+  "threads_caption": "The sign said do not touch, and I touched anyway. Oops\n\n🌸✨ #doNotTouch",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
