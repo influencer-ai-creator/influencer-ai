@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "fc790576-550e-4240-869c-990ac62cf5ba",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fc790576_video_2359.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "They said not to touch it. My finger had opinions. 🙈 #DO NOT TOUCH #oops",
+  "next_time": 1797870600,
+  "storage": "release",
+  "threads_caption": "They said not to touch it. My finger had opinions. 🙈 #DO NOT TOUCH\n\n#oops",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
