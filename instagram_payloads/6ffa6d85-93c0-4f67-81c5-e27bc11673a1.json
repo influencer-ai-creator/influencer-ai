@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "6ffa6d85-93c0-4f67-81c5-e27bc11673a1",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6ffa6d85_video_2871.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "okay so this actually happened\nsir got kissed by the mistletoe and just stood there like a statue 💀 🔔\nbe honest, should he have run or should he have gone back for round two?",
+  "next_time": 1797885000,
+  "storage": "release",
+  "threads_caption": "okay so this actually happened\nsir got kissed by the mistletoe and just stood there like a statue 💀 🔔\nbe honest, should he have run or should he have gone back for round two?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
