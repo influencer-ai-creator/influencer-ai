@@ -1,0 +1,34 @@
+{
+  "compte": "grace_story",
+  "pub_id": "964de49a-e628-4477-97fe-4fba5a6fb1f5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_03.jpg"
+  ],
+  "caption": "first night back with the third-year seminar table tonight.\nwe ended up in chippendale and ordered like we still had lecture budget. patatas bravas with the extra hot sauce, jamón, a carafe of house red, and my sparkling water with lime because apparently that keeps me included.\npriya, theo and cleo asked what i’m doing now that the degree is finished. the honest answer is the whole thing is empty and i’m enjoying it.\nthen they started on what comes next and i became extremely bad at pretending i was casual 😂\nalso won the trivia on the paper placemat. i will be mentioning this forever.",
+  "next_time": 1797542100,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_fb_reel_235.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_story_slide_235_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_964de49a_slide_235_03.jpg"
+  ],
+  "threads_caption": "first night back with the third-year seminar table tonight.\nwe ended up in chippendale and ordered like we still had lecture budget. patatas bravas with the extra hot sauce, jamón, a carafe of house red, and my sparkling water with lime because apparently that keeps me included.\npriya, theo and cleo asked what i’m doing now that the degree is finished. the honest answer is the whole thing is empty and i’m enjoying it.",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  }
+}
