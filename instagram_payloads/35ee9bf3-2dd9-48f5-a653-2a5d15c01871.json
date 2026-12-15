@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "35ee9bf3-2dd9-48f5-a653-2a5d15c01871",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_35ee9bf3_video_2347.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Under the mistletoe, a passing stranger made the oldest little market rule work on me, and then the light strings decided to join in ❄️💜.\nI got kissed, laughed into my cocoa, and the whole stall bloomed red, green and blue like it had been waiting for an excuse ✨.\n#RooftopChristmasMarket #LightStrings",
+  "next_time": 1797926400,
+  "storage": "release",
+  "threads_caption": "Under the mistletoe, a passing stranger made the oldest little market rule work on me, and then the light strings decided to join in ❄️💜.\nI got kissed, laughed into my cocoa, and the whole stall bloomed red, green and blue like it had been waiting for an excuse\n\n✨. #RooftopChristmasMarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
