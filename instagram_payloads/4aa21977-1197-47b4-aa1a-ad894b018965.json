@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "4aa21977-1197-47b4-aa1a-ad894b018965",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_4aa21977_video_19768.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was warming my fingers around a wooden mug of mulled wine, watching the stalls glow in the snow, when a visitor tried to push too close to my spot. I gave the little wand a flick and turned the awkward moment into a golden statue—classy, really. ✨🎄 #ChristmasMarket #Prague #WinterTreat #MulledWine",
+  "next_time": 1798054200,
+  "storage": "release",
+  "threads_caption": "I was warming my fingers around a wooden mug of mulled wine, watching the stalls glow in the snow, when a visitor tried to push too close to my spot. I gave the little wand a flick and turned the awkward moment into a golden statue—classy, really.\n\n✨🎄 #ChristmasMarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
