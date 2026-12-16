@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "bbf586a2-b859-4bc7-9041-8bce794fb291",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bbf586a2_video_2476.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "You won't believe what this guy just asked me while I was just browsing the racks! 😱\n\nHe was so charming that I couldn't help but go along with his little plan... 😉✨\n\n#ParisVibes #ShoppingSpree #UnexpectedMoments #OOTD",
+  "next_time": 1798020000,
+  "storage": "release",
+  "threads_caption": "You won't believe what this guy just asked me while I was just browsing the racks! 😱\n\nHe was so charming that I couldn't help but go along with his little plan...\n\n😉✨ #ParisVibes",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
