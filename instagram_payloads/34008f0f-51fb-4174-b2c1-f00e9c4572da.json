@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "34008f0f-51fb-4174-b2c1-f00e9c4572da",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_34008f0f_video_2355.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Under the mistletoe on the canal quay I was wrapping one bauble and nobody, and then some stranger pointed up and I did the grabbing. 😳✨ Three seconds later every bulb down the whole row of stalls lit green at once, like the market heard it too. 💜🌃\n\nBest gift I didn't have to buy. ❄️\n\n#canalquaymarket #christmasinthetowers #nightlight #snowandslush",
+  "next_time": 1798043400,
+  "storage": "release",
+  "threads_caption": "Under the mistletoe on the canal quay I was wrapping one bauble and nobody, and then some stranger pointed up and I did the grabbing. 😳✨ Three seconds later every bulb down the whole row of stalls lit green at once, like the market heard it too. 💜🌃\n\nBest gift I didn't have to buy.\n\n❄️ #canalquaymarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
