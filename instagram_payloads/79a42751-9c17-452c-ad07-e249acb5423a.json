@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "79a42751-9c17-452c-ad07-e249acb5423a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_79a42751_video_2879.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "bro did NOT see that coming\nthe mistletoe did its work, she barely had to try 😭✨\nwho saw it first, be honest?",
+  "next_time": 1798113600,
+  "storage": "release",
+  "threads_caption": "bro did NOT see that coming\nthe mistletoe did its work, she barely had to try 😭✨\nwho saw it first, be honest?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
