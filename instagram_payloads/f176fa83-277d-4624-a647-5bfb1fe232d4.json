@@ -1,0 +1,16 @@
+{
+  "compte": "grace_story",
+  "pub_id": "f176fa83-277d-4624-a647-5bfb1fe232d4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_f176fa83_video_242.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "took the ferry across because sitting in traffic is a myth and i wanted the ride. not going anywhere, not looking for anything, not stopping on the other side. flat white survived the wind, which is more than i can say for my plans. bridge from the water is the good side of the city 🌊",
+  "next_time": 1797939600,
+  "storage": "release",
+  "threads_caption": "took the ferry across because sitting in traffic is a myth and i wanted the ride. not going anywhere, not looking for anything, not stopping on the other side. flat white survived the wind, which is more than i can say for my plans. bridge from the water is the good side of the city 🌊",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": null,
+    "timezone": ""
+  }
+}
