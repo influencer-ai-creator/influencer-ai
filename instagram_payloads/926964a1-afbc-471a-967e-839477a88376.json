@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "926964a1-afbc-471a-967e-839477a88376",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_926964a1_video_2885.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "okay I did not need that in my camera roll\nthe wand flick and sudden freeze were wild 💀❄️\nwhat should we ask her to cast next, or are we all siding with him?",
+  "next_time": 1798200000,
+  "storage": "release",
+  "threads_caption": "okay I did not need that in my camera roll\nthe wand flick and sudden freeze were wild 💀❄️\nwhat should we ask her to cast next, or are we all siding with him?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
