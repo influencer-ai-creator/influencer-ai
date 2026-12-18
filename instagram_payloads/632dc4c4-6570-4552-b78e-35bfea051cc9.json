@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "632dc4c4-6570-4552-b78e-35bfea051cc9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_632dc4c4_video_2554.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "This Christmas-market photo turned into the boldest mistletoe-kiss rescue under glowing wooden stalls ✨\nHe pointed, I panicked, grabbed his collar for the kiss, then patted his cheek and went straight back to my mulled wine like I meant it 😳🎄\n#Vienna #RathausplatzChristkindlmarkt #ChristmasMarket #WinterMagic",
+  "next_time": 1798221600,
+  "storage": "release",
+  "threads_caption": "This Christmas-market photo turned into the boldest mistletoe-kiss rescue under glowing wooden stalls ✨\nHe pointed, I panicked, grabbed his collar for the kiss, then patted his cheek and went straight back to my mulled wine like I meant it\n\n😳🎄 #Vienna",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
