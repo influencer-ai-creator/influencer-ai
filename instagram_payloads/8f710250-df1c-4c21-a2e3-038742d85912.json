@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "8f710250-df1c-4c21-a2e3-038742d85912",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_8f710250_video_19783.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Was hunting the best gingerbread at the Kraków market ❄️ and one very large man decided my stall counter was his stall counter. Shook the post, shook the sugar right down onto my cookies 🍪 Sweet of him. One little flick and he was out of my market — cookies untouched, my evening intact. Some people just don't get an invitation ✨\n\n#christmasmarket #krakow #malaropol #winterwonderland #gingerbread #festivalseason #sweepszniper #holidaymagic",
+  "next_time": 1798196400,
+  "storage": "release",
+  "threads_caption": "Was hunting the best gingerbread at the Kraków market ❄️ and one very large man decided my stall counter was his stall counter. Shook the post, shook the sugar right down onto my cookies 🍪 Sweet of him. One little flick and he was out of my market — cookies untouched, my evening intact. Some people just don't get an invitation\n\n✨ #christmasmarket",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
