@@ -976,7 +976,7 @@ def _find_published_instagram(instagram_id, access_token, caption, since):
     Id du média déjà en ligne portant cette légende, publié après `since` ; None sinon.
 
     Une erreur de `media_publish` ne prouve PAS que rien n'est parti : le
-    28/09/2026, un carousel de grace_story a reçu trois 403 (code 4, sous-code
+    28/09/2026, un carousel a reçu trois 403 (code 4, sous-code
     2207051 « action bloquée ») et a été publié trois fois — chaque reprise crée
     un conteneur neuf, et Instagram n'est jamais abandonné. D'où cette relecture
     du compte avant toute nouvelle tentative.
