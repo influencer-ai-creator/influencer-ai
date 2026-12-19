@@ -227,13 +227,80 @@ def _read_payload(payload_file):
     try:
         with open(payload_file, encoding="utf-8") as f:
             payload = json.load(f)
+    except FileNotFoundError:
+        # Annulé pendant le run : le pull entre deux payloads vient de le retirer.
+        print(f"[SKIP] Payload {payload_file.name} retiré du dépôt entre-temps")
+        return None
     except (OSError, ValueError) as e:
         _fail(f"Payload {payload_file.name} illisible, ignoré : {e}")
         return None
     if not isinstance(payload, dict):
         _fail(f"Payload {payload_file.name} illisible, ignoré : racine non objet")
         return None
+    # Champs que la boucle lit sans garde : leur absence arrêtait le script avant le
+    # commit de l'état de TOUS les comptes (audit 19/12/2026 F5).
+    missing = [k for k in ("compte", "pub_id", "caption", "next_time")
+               if payload.get(k) is None or (k in ("compte", "pub_id") and payload[k] == "")]
+    if not missing:
+        try:
+            int(payload["next_time"])
+        except (TypeError, ValueError):
+            missing = ["next_time"]
+    if missing:
+        _fail(f"Payload {payload_file.name} invalide, ignoré : champ(s) {', '.join(missing)} absent(s) ou illisible(s)")
+        return None
     return payload
+
+
+GIT_PUSH_ATTEMPTS = 4
+
+
+def _git(*args, check=True, **kwargs):
+    return subprocess.run(["git", *args], cwd=base_dir, check=check, capture_output=True,
+                          text=True, **kwargs)
+
+
+def _settle_conflicts():
+    """Conclut une fusion en conflit : l'état du RUNNER fait foi (ce qu'il vient de
+    publier ne doit pas être défait par une copie plus ancienne). Fichier modifié ici,
+    supprimé là : on le garde ; supprimé ici (publié), modifié là : suppression."""
+    conflicted = _git("diff", "--name-only", "--diff-filter=U", check=False).stdout.split()
+    for name in conflicted:
+        if (base_dir / name).exists() and _git("checkout", "--ours", "--", name, check=False).returncode == 0:
+            _git("add", "--", name)
+        else:
+            _git("rm", "-f", "--", name, check=False)
+    return _git("commit", "--no-edit", check=False).returncode == 0
+
+
+def _commit_and_push(message):
+    """Commit puis push de ce que le runner vient de changer — seulement s'il y a un
+    changement — avec quelques reprises pull + push (un autre push a pu passer entre
+    deux). Renvoie None si tout va bien, sinon le message d'échec (à passer à `_fail`).
+    Appelé après CHAQUE payload : un échec git final ne perd plus l'état (F5)."""
+    if DRY_RUN:
+        return None
+    try:
+        _git("config", "user.name", "github-actions")
+        _git("config", "user.email", "actions@github.com")
+        _git("add", "-A")
+        if not _git("status", "--porcelain").stdout.strip():
+            return None
+        _git("commit", "-m", message)
+    except Exception as e:
+        return f"commit impossible : {_redact(e)}"
+    last = ""
+    for _attempt in range(GIT_PUSH_ATTEMPTS):
+        pulled = _git("pull", "--no-rebase", "--no-edit", check=False)
+        if pulled.returncode != 0 and not _settle_conflicts():
+            _git("merge", "--abort", check=False)
+            last = f"pull impossible : {_redact((pulled.stderr or pulled.stdout or '').strip()[:300])}"
+            continue
+        pushed = _git("push", check=False)
+        if pushed.returncode == 0:
+            return None
+        last = f"push refusé : {_redact((pushed.stderr or '').strip()[:300])}"
+    return last
 
 
 def _write_payload_state(payload_file, payload, state):
@@ -584,6 +651,139 @@ def _first_alert(payload, name):
     return True
 
 
+class _MetaFetchError(RuntimeError):
+    """Meta n'a pas su traiter un média que nous lui avons donné (conteneur Threads
+    en `ERROR` / `UNKNOWN`) : même famille que 2207052, voir `_is_download_error`."""
+
+
+class _VideoRejected(RuntimeError):
+    """Meta a rejeté la vidéo ou fait expirer sa session : elle ne paraîtra pas. Seul cas où un
+    Reel déjà envoyé peut être recréé — un statut ILLISIBLE ne dit rien."""
+
+
+class _LookupFailed(RuntimeError):
+    """Le compte n'a pas pu être relu : on ne sait pas si la publication existe."""
+
+
+_FETCH_SUBCODES = {2207052, 2207077}
+
+
+def _names_fetch_error(exc):
+    """Vrai si la réponse de Meta NOMME un échec de téléchargement du média."""
+    if isinstance(exc, _MetaFetchError):
+        return True
+    text = str(exc)
+    subcodes = {int(c) for c in re.findall(r"""['"]error_subcode['"]\s*:\s*(\d+)""", text)}
+    subcodes |= {int(c) for c in re.findall(r"\b(2207052|2207077)\b", text)}
+    return bool(subcodes & _FETCH_SUBCODES) or "FileUrlProcessingError" in text
+
+
+def _is_download_error(exc):
+    """Vrai si `exc` est l'échec de téléchargement PRÉVU côté Meta (2207052, 2207077,
+    504 FileUrlProcessingError, conteneur `UNKNOWN`) : seul cas où le runner relit le
+    média et attend. Toute autre erreur (Buffer, délai dépassé, 400 franc…) compte
+    comme un vrai échec — l'attente 24 h les masquait (audit 19/12/2026 F4)."""
+    if exc is None:
+        return False
+    response = getattr(exc, "response", None)
+    if response is not None and getattr(response, "status_code", None) == 504:
+        return True
+    return _names_fetch_error(exc)
+
+
+def _may_wait_on_meta(name, exc):
+    """L'échec de `name` peut-il être imputé à Meta (attente sans tentative) ?
+    Jamais pour une Story : une série rejouée republierait les slides déjà parties
+    (audit 19/12/2026 F3) — leur unique essai reste l'essai."""
+    return name not in STORY_TARGETS and _is_download_error(exc)
+
+
+def _is_uncertain(exc):
+    """Vrai si l'appel qui PUBLIE n'a rendu aucune réponse exploitable (délai dépassé,
+    coupure, 5xx) : Meta a pu publier malgré tout. Un échec de téléchargement NOMMÉ, lui,
+    est franc ; un 504 nu est une passerelle qui n'a pas attendu la réponse, donc un doute."""
+    if _names_fetch_error(exc):
+        return False
+    if isinstance(exc, (requests.Timeout, requests.ConnectionError, TimeoutError)):
+        return True
+    response = getattr(exc, "response", None)
+    return response is not None and (getattr(response, "status_code", 0) or 0) >= 500
+
+
+# Une publication incertaine que la relecture du compte ne retrouve pas peut être
+# rejouée passé ce délai (Meta a eu le temps d'indexer ; sinon elle n'a pas eu lieu).
+UNCERTAIN_RETRY_AFTER_S = 3 * 3600
+
+
+def _guarded_publish(resume, save, call, find, label):
+    """Appelle `call()`, le POST qui PUBLIE, sans jamais le rejouer à l'aveugle.
+
+    `resume["publishing_at"]` est posé AVANT l'appel et persisté : un runner tué, un
+    délai dépassé ou une coupure laissent donc la trace du doute. Au passage suivant,
+    `find(since)` relit le compte (comme `_find_published_instagram`) : trouvé → c'est
+    publié ; introuvable → on attend (`TargetPending`, alerte unique) jusqu'à
+    UNCERTAIN_RETRY_AFTER_S, puis on rejoue. Compte ILLISIBLE (`_LookupFailed`) : jamais
+    rejoué, même passé ce délai — l'échec est compté, la cible finit abandonnée plutôt que
+    publiée deux fois. Un refus franc lève, le doute est levé.
+    Renvoie `call()`, ou l'id retrouvé par `find`."""
+    def look_up(start):
+        try:
+            return find(start - 300), None
+        except _LookupFailed as e:
+            print(f"  [WARN] {label} : {e}")
+            return None, e
+
+    since = resume.get("publishing_at")
+    if since:
+        found, unreadable = look_up(since)
+        if found:
+            resume.pop("publishing_at", None)
+            save()
+            print(f"  [OK] {label} déjà en ligne malgré l'incertitude précédente ({found})")
+            return found
+        if time.time() - since < UNCERTAIN_RETRY_AFTER_S:
+            raise TargetPending(
+                f"{label} : l'appel précédent est resté sans réponse et la publication est "
+                "introuvable pour l'instant — aucune republication à l'aveugle "
+                "(nouvel essai possible après 3 h)", alert=True)
+        if unreadable:
+            raise RuntimeError(
+                f"{label} : publication incertaine et compte illisible ({unreadable}) — vérifie "
+                "sur le réseau, elle n'est pas renvoyée")
+    resume["publishing_at"] = int(time.time())
+    save()
+    try:
+        result = call()
+    except Exception as e:
+        if not _is_uncertain(e):
+            resume.pop("publishing_at", None)
+            save()
+            raise
+        found, _ = look_up(resume["publishing_at"])
+        if found:
+            resume.pop("publishing_at", None)
+            save()
+            return found
+        raise TargetPending(
+            f"{label} : appel resté sans réponse ({_redact(e)}) — vérifie sur le réseau si "
+            "la publication existe (aucune republication à l'aveugle)", alert=True)
+    resume.pop("publishing_at", None)
+    return result
+
+
+def _report_pending(payload, name, label, folder, pub_id, pending):
+    """Signale une cible en attente. Une attente qui demande une VÉRIFICATION HUMAINE
+    (`alert`) ne fait échouer le run qu'UNE fois par cible (`_first_alert`) : un doute
+    Buffer ou une publication Meta incertaine alertaient à chaque run (audit 19/12/2026,
+    observations). Les passages suivants restent au dashboard."""
+    if pending.alert and _first_alert(payload, f"{name}:pending"):
+        _fail(f"{folder}: {label} {pub_id} -> {pending}")
+    elif pending.alert:
+        _warn(f"{folder}: {label} {pub_id} -> {pending}")
+    else:
+        print(f"[{pub_id}] [WAIT] {label} : {pending}")
+
+
 def _fetch_wait(payload, name, media_ok, now):
     """Décide si l'échec de la cible `name` est imputé à Meta (True : attente,
     aucune tentative consommée). Note dans le payload (`fetch_wait_since`)
@@ -766,16 +966,19 @@ def _stuck_rows(payload_dir):
                 data = json.load(f)
         except Exception:
             continue
-        attempts = data.get("attempts") or {}
-        if not attempts:
-            continue
-        done = [k for k, v in (data.get("done") or {}).items() if v]
-        rows.append((
-            data.get("compte", "?").upper(),
-            data.get("pub_id", "?")[:8],
-            ", ".join(f"{k}×{v}" for k, v in sorted(attempts.items())),
-            ", ".join(sorted(done)) or "—",
-        ))
+        try:
+            attempts = data.get("attempts") or {}
+            if not attempts:
+                continue
+            done = [k for k, v in (data.get("done") or {}).items() if v]
+            rows.append((
+                str(data.get("compte", "?")).upper(),
+                str(data.get("pub_id", "?"))[:8],
+                ", ".join(f"{k}×{v}" for k, v in sorted(attempts.items())),
+                ", ".join(sorted(done)) or "—",
+            ))
+        except Exception:
+            continue    # payload mal formé : signalé par la boucle, jamais fatal ici
     return sorted(rows)
 
 
@@ -1093,9 +1296,9 @@ def _poll_facebook_video(video_id, access_token, label, max_wait=300, poll_every
         publishing   = (status.get("publishing_phase") or {}).get("status", "")
 
         if "error" in (video_status, processing, publishing):
-            raise RuntimeError(f"Traitement {label} rejeté par Meta : {json.dumps(status)}")
+            raise _VideoRejected(f"Traitement {label} rejeté par Meta : {json.dumps(status)}")
         if video_status == "expired":
-            raise RuntimeError(f"Session d'upload {label} expirée : {json.dumps(status)}")
+            raise _VideoRejected(f"Session d'upload {label} expirée : {json.dumps(status)}")
         if publishing == "complete":
             return
         # video_status "ready" sans publishing_phase renseignée = ancien schéma
@@ -1240,19 +1443,59 @@ def publish_video_story(instagram_id, access_token, video_url):
     return True
 
 
-def publish_carousel_facebook_post(facebook_id, access_token, fb_reel_url, children_urls, caption):
+def publish_carousel_facebook_post(facebook_id, access_token, fb_reel_url, children_urls, caption,
+                                   resume=None, save=None):
     """Fil Facebook d'un carousel : le Reel diaporama des slides (`fb_reel_url`, rendu à la mise
     en file) s'il existe, sinon la photo de couverture (`publish_carousel_facebook`) — payload
     antérieur à la fonctionnalité, rendu échoué ou expiré.
 
     Retourne un BOOLÉEN franc (le tuple de `publish_carousel_facebook` est déballé ici)."""
     if fb_reel_url:
-        return bool(publish_video_facebook(facebook_id, access_token, fb_reel_url, caption))
-    ok, _ = publish_carousel_facebook(facebook_id, access_token, children_urls, caption)
+        return bool(publish_video_facebook(facebook_id, access_token, fb_reel_url, caption,
+                                           resume=resume, save=save))
+    ok, _ = publish_carousel_facebook(facebook_id, access_token, children_urls, caption,
+                                      resume=resume, save=save)
     return ok
 
 
-def publish_carousel_facebook(facebook_id, access_token, children_urls, caption):
+def _find_published_facebook(facebook_id, access_token, caption, since):
+    """Id du post Facebook déjà en ligne portant cette légende depuis `since`, sinon None.
+    Même rôle que `_find_published_instagram` : un `/photos` resté sans réponse a pu
+    publier. Un échec de lecture lève `_LookupFailed`."""
+    try:
+        r = _get(f"https://graph.facebook.com/v25.0/{facebook_id}/feed",
+                 params={"fields": "id,message", "since": int(since), "limit": 25,
+                         "access_token": access_token})
+        _check(r, "FB /feed (recherche d'un doublon)")
+    except Exception as e:
+        raise _LookupFailed(f"vérification d'un post Facebook antérieur impossible : {_redact(e)}")
+    wanted = (caption or "").strip()
+    for post in r.json().get("data") or []:
+        if (post.get("message") or "").strip() == wanted:
+            return post.get("id")
+    return None
+
+
+def _facebook_photo(facebook_id, access_token, url, caption, what, resume, save):
+    """POST `/photos` qui publie, sous garde d'incertitude (`_guarded_publish`).
+    Renvoie l'id du post (créé ou retrouvé)."""
+    resume = resume if resume is not None else {}
+    save = save or (lambda: None)
+
+    def call():
+        r = _post(f"https://graph.facebook.com/v25.0/{facebook_id}/photos",
+                  data={"url": url, "caption": caption, "access_token": access_token})
+        _check(r, what)
+        return r.json().get("post_id") or r.json().get("id", "") or "ok"
+
+    return _guarded_publish(
+        resume, save, call,
+        lambda since: _find_published_facebook(facebook_id, access_token, caption, since),
+        "Facebook")
+
+
+def publish_carousel_facebook(facebook_id, access_token, children_urls, caption,
+                              resume=None, save=None):
     """Publie un carousel sur une Page Facebook — en PHOTO UNIQUE (slide 0).
 
     REPLI : le fil Facebook d'un carousel est d'abord un Reel diaporama (`fb_reel_url`, voir
@@ -1275,18 +1518,13 @@ def publish_carousel_facebook(facebook_id, access_token, children_urls, caption)
         print(f"  [WARN FB] Aucun slide image disponible (tous en .mp4 ?) — post Facebook ignoré")
         return False, None
 
-    photos_endpoint = f"https://graph.facebook.com/v25.0/{facebook_id}/photos"
-    r = _post(
-        photos_endpoint,
-        data={"url": cover, "caption": caption, "access_token": access_token},
-    )
-    _check(r, "FB /photos (couverture carousel)")
-    post_id = r.json().get("post_id") or r.json().get("id", "")
+    post_id = _facebook_photo(facebook_id, access_token, cover, caption,
+                              "FB /photos (couverture carousel)", resume, save)
     print(f"  [POST FB] Photo de couverture publiée : {post_id}")
     return True, post_id
 
 
-def publish_video_facebook(facebook_id, access_token, video_url, caption):
+def publish_video_facebook(facebook_id, access_token, video_url, caption, resume=None, save=None):
     """
     Publie une vidéo sur une Page Facebook en tant que Reel (9:16, sans bandes noires).
 
@@ -1301,42 +1539,83 @@ def publish_video_facebook(facebook_id, access_token, video_url, caption):
     L'étape 3 ne fait qu'ACCEPTER la demande : la publication réelle est
     confirmée par _poll_facebook_video (cf. son docstring).
 
+    `resume` (dict du payload) garde `video_id` dès sa création et `finishing_at`
+    avant l'étape 3 : une reprise ne recrée JAMAIS la vidéo, elle relit son statut
+    (audit 19/12/2026 F4). Un délai dépassé reste « en attente » (`TargetPending`).
+
     Retourne (success: bool).
     """
-    # Étape 1 : Initialiser
-    r = _post(
-        f"https://graph.facebook.com/v25.0/{facebook_id}/video_reels",
-        data={"upload_phase": "start", "access_token": access_token}
-    )
-    _check(r, "FB /video_reels (start)")
-    video_id = r.json()["video_id"]
-    print(f"  [PKG] Reel Facebook initialisé : {video_id}")
+    resume = resume if resume is not None else {}
+    save = save or (lambda: None)
+    if resume.get("url") != video_url:
+        resume.clear()
+        resume["url"] = video_url
+    video_id = resume.get("video_id")
 
-    # Étape 2 : Upload depuis URL hébergée
-    ru = _post(
-        f"https://rupload.facebook.com/video-upload/v25.0/{video_id}",
-        headers={
-            "Authorization": f"OAuth {access_token}",
-            "file_url":      video_url,
-        }
-    )
-    _check(ru, "FB rupload (reel)")
-    print(f"  [UP] Vidéo transmise à Meta")
+    if not (video_id and resume.get("finishing_at")):
+        if not video_id:
+            # Étape 1 : Initialiser
+            r = _post(
+                f"https://graph.facebook.com/v25.0/{facebook_id}/video_reels",
+                data={"upload_phase": "start", "access_token": access_token}
+            )
+            _check(r, "FB /video_reels (start)")
+            video_id = r.json()["video_id"]
+            resume["video_id"] = video_id
+            save()
+            print(f"  [PKG] Reel Facebook initialisé : {video_id}")
 
-    # Étape 3 : Publier
-    rp = _post(
-        f"https://graph.facebook.com/v25.0/{facebook_id}/video_reels",
-        data={
-            "video_id":     video_id,
-            "upload_phase": "finish",
-            "video_state":  "PUBLISHED",
-            "description":  caption,
-            "access_token": access_token,
-            **AI_FLAGS,
-        }
-    )
-    _check(rp, "FB /video_reels (finish)")
-    _poll_facebook_video(video_id, access_token, label="Reel Facebook")
+        # Étape 2 : Upload depuis URL hébergée
+        ru = _post(
+            f"https://rupload.facebook.com/video-upload/v25.0/{video_id}",
+            headers={
+                "Authorization": f"OAuth {access_token}",
+                "file_url":      video_url,
+            }
+        )
+        _check(ru, "FB rupload (reel)")
+        print(f"  [UP] Vidéo transmise à Meta")
+
+        # Étape 3 : Publier — la trace du doute est posée AVANT l'appel.
+        resume["finishing_at"] = int(time.time())
+        save()
+        try:
+            rp = _post(
+                f"https://graph.facebook.com/v25.0/{facebook_id}/video_reels",
+                data={
+                    "video_id":     video_id,
+                    "upload_phase": "finish",
+                    "video_state":  "PUBLISHED",
+                    "description":  caption,
+                    "access_token": access_token,
+                    **AI_FLAGS,
+                }
+            )
+            _check(rp, "FB /video_reels (finish)")
+        except Exception as e:
+            if not _is_uncertain(e):
+                resume.clear()
+                save()
+                raise
+            print(f"  [WARN] Reel Facebook : réponse du finish perdue ({_redact(e)}) — statut relu")
+
+    try:
+        _poll_facebook_video(video_id, access_token, label="Reel Facebook")
+    except _VideoRejected:
+        resume.clear()      # rejeté ou expiré par Meta : la reprise repart d'une vidéo neuve
+        save()
+        raise
+    except Exception as e:
+        # Délai dépassé ou statut illisible (réseau, HTTP) : le Reel est peut-être en ligne.
+        if _is_auth_error(e):
+            raise           # token : alerte tout de suite, l'id reste pour la reprise
+        if time.time() - resume["finishing_at"] < UNCERTAIN_RETRY_AFTER_S:
+            raise TargetPending(f"Reel Facebook {video_id} : {_redact(e)}")
+        if not isinstance(e, TimeoutError):
+            raise           # toujours illisible : échec compté, jamais recréé à l'aveugle
+        resume.clear()
+        save()
+        raise RuntimeError(f"Reel Facebook {video_id} jamais confirmé après 3 h, repris à zéro")
     print(f"  [OK] Reel Facebook publié")
     return True
 
@@ -1426,9 +1705,10 @@ def _poll_threads_container(container_id, access_token, max_wait=180, poll_every
             status   = data.get("status", "")
             if status == "FINISHED":
                 return True
-            if status == "ERROR":
-                print(f"  [FAIL] {label} conteneur en erreur : {data.get('error_message', '')}")
-                return False
+            if status in ("ERROR", "UNKNOWN"):
+                # Meta n'a pas su traiter le média : échec de téléchargement prévu.
+                raise _MetaFetchError(
+                    f"{label} conteneur {status} : {data.get('error_message', '')}")
         else:
             http_err += 1
             print(f"  [WARN] Erreur HTTP {r.status_code} en sondant {label} ({http_err}/{MAX_HTTP_ERR})")
@@ -1437,8 +1717,8 @@ def _poll_threads_container(container_id, access_token, max_wait=180, poll_every
                 return False
         time.sleep(poll_every)
         waited += poll_every
-    print(f"  [FAIL] {label} conteneur non prêt après {max_wait}s")
-    return False
+    # Pas un échec : le conteneur peut juste être lent. Il reste dans le payload.
+    raise TargetPending(f"{label} conteneur Threads non prêt après {max_wait}s")
 
 
 def publish_photo_story_facebook(facebook_id, access_token, image_url):
@@ -1501,18 +1781,27 @@ def _publish_ig_story(instagram_id, access_token, url, label="Story"):
     return True
 
 
-def _publish_story_series(publish_one, urls, label):
+def _publish_story_series(publish_one, urls, label, sent=None, on_sent=None):
     """
     Publie chaque URL en Story, dans l'ordre (mode « chaque slide en Story »
     d'un carousel, §5.10 C11). Un échec n'arrête pas les suivantes : la cible
     Story n'a qu'un essai (TARGETS), l'interrompre perdrait le reste de la série.
     Renvoie True seulement si toutes sont parties.
+
+    `sent` (liste gardée dans le payload) mémorise les slides DÉJÀ parties : une
+    reprise ne les republie jamais (audit 19/12/2026 F3) ; `on_sent` persiste.
     """
+    sent = sent if sent is not None else []
     failed = 0
     for i, url in enumerate(urls, 1):
+        if url in sent:
+            continue
         try:
             if not publish_one(url):
                 raise RuntimeError("échec signalé")
+            sent.append(url)
+            if on_sent:
+                on_sent()
         except Exception as e:
             failed += 1
             print(f"  [WARN] {label} {i}/{len(urls)} : {_redact(e)}")
@@ -1564,7 +1853,29 @@ def _threads_container(threads_id, access_token, params, label=""):
     return cid
 
 
-def publish_threads(threads_id, access_token, media_type, media_url, children, text):
+def _find_published_threads(threads_id, access_token, text, since):
+    """Id du post Threads déjà en ligne portant ce texte depuis `since`, sinon None
+    (relecture après un `threads_publish` resté sans réponse, cf. `_guarded_publish`)."""
+    try:
+        r = _get(f"{_THREADS_BASE}/{threads_id}/threads",
+                 params={"fields": "id,text", "since": int(since), "limit": 25,
+                         "access_token": access_token})
+        _check(r, "Threads (recherche d'un doublon)")
+    except Exception as e:
+        raise _LookupFailed(f"vérification d'un post Threads antérieur impossible : {_redact(e)}")
+    wanted = (text or "").strip()
+    for post in r.json().get("data") or []:
+        if (post.get("text") or "").strip() == wanted:
+            return post.get("id")
+    return None
+
+
+# Un conteneur Threads expire au bout de 24 h : une reprise plus tardive recrée tout.
+THREADS_CONTAINER_TTL_S = 20 * 3600
+
+
+def publish_threads(threads_id, access_token, media_type, media_url, children, text,
+                    resume=None, save=None):
     """
     Publie sur Threads (image, vidéo ou carousel).
 
@@ -1575,63 +1886,117 @@ def publish_threads(threads_id, access_token, media_type, media_url, children, t
     (publishing/threads.truncate_caption) : le script ne fait que la relayer,
     avec une coupe de sécurité si un vieux payload n'en portait pas.
 
+    `resume` (dict du payload) garde les ids des conteneurs dès leur création
+    (`children`, `container_id`) : une reprise reprend le sondage au lieu de
+    recréer, et `threads_publish` passe par `_guarded_publish` (audit 19/12/2026 F4).
+
     Retourne (publié, id du post) — même contrat que les `publish_*` Instagram.
     """
-    if media_type == "CAROUSEL":
-        # Garde AVANT la boucle : la tester après aurait créé des conteneurs
-        # pour rien, et consommé une tentative sur un payload voué à l'échec.
-        if len(children) < 2:
-            print(f"  [FAIL] Carousel Threads : {len(children)} item(s), minimum 2")
-            return False, None
+    resume = resume if resume is not None else {}
+    save = save or (lambda: None)
+    if resume.get("created_at") and time.time() - resume["created_at"] > THREADS_CONTAINER_TTL_S \
+            and not resume.get("publishing_at"):
+        resume.clear()      # conteneurs expirés côté Meta
+    if resume.get("kind") not in (None, media_type, ):
+        resume.clear()
 
-        # Chaque item devient un conteneur enfant, puis un conteneur parent les
-        # agrège. Threads accepte 2 à 20 enfants — les carousels du projet sont
-        # plafonnés à 10 par l'API Instagram, donc toujours dans les clous.
-        child_ids = [
-            _threads_container(threads_id, access_token,
-                               {**_threads_media_params(url), "is_carousel_item": "true"},
-                               label=f"Slide {i}")
-            for i, url in enumerate(children)
-        ]
+    def remember(**fields):
+        resume.setdefault("created_at", int(time.time()))
+        resume["kind"] = media_type
+        resume.update(fields)
+        save()
 
-        # Chaque enfant doit être FINISHED AVANT d'être référencé par le parent :
-        # Meta rejette sinon le conteneur carousel avec
-        #   « Invalid Carousel Children — invalid, nonexistent, or expired »
-        # (code 100, sous-code 4279004), sans dire que la cause est l'attente.
-        # Un slide vidéo (musique muxée, §5.12 M12) n'est jamais prêt à temps.
-        # Tous les enfants sont créés d'abord : leur traitement se recouvre côté
-        # Meta, le sondage ne paie donc que le plus lent — et comme il vérifie
-        # avant de dormir, un slide image déjà prêt ne coûte rien.
-        for i, cid in enumerate(child_ids):
-            if not _poll_threads_container(cid, access_token, label=f"Slide {i}"):
-                print(f"  [FAIL] Carousel Threads : slide {i} non exploitable")
+    if not resume.get("container_id"):
+        if media_type == "CAROUSEL":
+            # Garde AVANT la boucle : la tester après aurait créé des conteneurs
+            # pour rien, et consommé une tentative sur un payload voué à l'échec.
+            if len(children) < 2:
+                print(f"  [FAIL] Carousel Threads : {len(children)} item(s), minimum 2")
                 return False, None
 
-        container_id = _threads_container(
-            threads_id, access_token,
-            {"media_type": "CAROUSEL", "children": ",".join(child_ids), "text": text},
-            label="Carousel",
-        )
-    else:
-        container_id = _threads_container(
-            threads_id, access_token,
-            {**_threads_media_params(media_url), "text": text},
-            label="Vidéo" if _is_video(media_url) else "Image",
-        )
+            # Chaque item devient un conteneur enfant, puis un conteneur parent les
+            # agrège. Threads accepte 2 à 20 enfants — les carousels du projet sont
+            # plafonnés à 10 par l'API Instagram, donc toujours dans les clous.
+            child_ids = resume.get("children") or []
+            if not child_ids:
+                child_ids = [
+                    _threads_container(threads_id, access_token,
+                                       {**_threads_media_params(url), "is_carousel_item": "true"},
+                                       label=f"Slide {i}")
+                    for i, url in enumerate(children)
+                ]
+                remember(children=child_ids)
 
-    if not _poll_threads_container(container_id, access_token, label=media_type):
-        return False, None
+            # Chaque enfant doit être FINISHED AVANT d'être référencé par le parent :
+            # Meta rejette sinon le conteneur carousel avec
+            #   « Invalid Carousel Children — invalid, nonexistent, or expired »
+            # (code 100, sous-code 4279004), sans dire que la cause est l'attente.
+            # Un slide vidéo (musique muxée, §5.12 M12) n'est jamais prêt à temps.
+            # Tous les enfants sont créés d'abord : leur traitement se recouvre côté
+            # Meta, le sondage ne paie donc que le plus lent — et comme il vérifie
+            # avant de dormir, un slide image déjà prêt ne coûte rien.
+            for i, cid in enumerate(child_ids):
+                try:
+                    ready = _poll_threads_container(cid, access_token, label=f"Slide {i}")
+                except _MetaFetchError:
+                    resume.clear()
+                    save()
+                    raise
+                if not ready:
+                    print(f"  [FAIL] Carousel Threads : slide {i} non exploitable")
+                    resume.clear()
+                    save()
+                    return False, None
 
-    rp = _post(
-        f"{_THREADS_BASE}/{threads_id}/threads_publish",
-        data={"creation_id": container_id, "access_token": access_token},
-    )
-    _check(rp, f"Publication {media_type}")
-    # Publié quoi qu'il arrive : un corps sans id ne doit pas faire republier.
+            container_id = _threads_container(
+                threads_id, access_token,
+                {"media_type": "CAROUSEL", "children": ",".join(child_ids), "text": text},
+                label="Carousel",
+            )
+        else:
+            container_id = _threads_container(
+                threads_id, access_token,
+                {**_threads_media_params(media_url), "text": text},
+                label="Vidéo" if _is_video(media_url) else "Image",
+            )
+        remember(container_id=container_id)
+    container_id = resume["container_id"]
+
+    if not resume.get("publishing_at"):
+        try:
+            ready = _poll_threads_container(container_id, access_token, label=media_type)
+        except _MetaFetchError:
+            resume.clear()
+            save()
+            raise
+        if not ready:
+            resume.clear()
+            save()
+            return False, None
+
+    def call():
+        rp = _post(
+            f"{_THREADS_BASE}/{threads_id}/threads_publish",
+            data={"creation_id": container_id, "access_token": access_token},
+        )
+        _check(rp, f"Publication {media_type}")
+        # Publié quoi qu'il arrive : un corps sans id ne doit pas faire republier.
+        try:
+            return rp.json().get("id") or "ok"
+        except ValueError:
+            return "ok"
+
     try:
-        return True, rp.json().get("id")
-    except ValueError:
-        return True, None
+        post_id = _guarded_publish(
+            resume, save, call,
+            lambda since: _find_published_threads(threads_id, access_token, text, since),
+            "Threads")
+    except Exception:
+        if not resume.get("publishing_at"):     # refus franc : conteneur à refaire, pas à rejouer
+            resume.clear()
+            save()
+        raise
+    return True, (None if post_id == "ok" else post_id)
 
 
 # ==========================================
@@ -1887,7 +2252,20 @@ def _buffer_publish(platform, payload, payload_file, state, folder, pub_id, medi
 # BOUCLE DE PUBLICATION
 # ==========================================
 
+def _checkpoint(label):
+    """État commité et poussé AVANT de passer au payload suivant, et après le dernier
+    (audit 19/12/2026 F5) : un échec git final ou un script interrompu ne fait plus
+    republier ce qui est parti. Un échec git passe par `_fail`."""
+    failure = _commit_and_push("🤖 Update dashboard & published status")
+    if failure:
+        _fail(f"Git : {failure} — l'état de {label} sera repris au prochain run")
+
+
+_previous = None
 for payload_file in payload_dir.glob("*.json"):
+    if _previous:
+        _checkpoint(_previous)
+    _previous = payload_file.name
     print(f"\n--- Traitement de {payload_file.name} ---")
     payload = _read_payload(payload_file)
     if payload is None:
@@ -1933,6 +2311,17 @@ for payload_file in payload_dir.glob("*.json"):
 
     # --- État de publication (reprise partielle — voir TARGETS en tête) ---
     state = PayloadState(payload)
+
+    def save():
+        _write_payload_state(payload_file, payload, state)
+
+    def resume_of(name):
+        """Ids déjà créés chez le réseau `name` (reprise sans recréer, F4)."""
+        return payload.setdefault("resume", {}).setdefault(name, {})
+
+    def sent_stories(name):
+        """Slides de Story déjà parties pour `name` (jamais republiées, F3)."""
+        return payload.setdefault("stories_sent", {}).setdefault(name, [])
 
     # Déclaration IA de CE payload (voir AI_GENERATED en tête).
     AI_FLAGS = AI_GENERATED if payload.get("ai_generated", True) else {}
@@ -1987,16 +2376,13 @@ for payload_file in payload_dir.glob("*.json"):
             # Renvoie un booléen franc (le tuple de la photo est déballé dedans : le
             # rendre tel quel marquait le réseau publié même en échec).
             return publish_carousel_facebook_post(
-                facebook_id, access_token, payload.get("fb_reel_url"), fb_children, caption)
+                facebook_id, access_token, payload.get("fb_reel_url"), fb_children, caption,
+                resume=resume_of("facebook"), save=save)
         if media_type == "VIDEO":
-            return publish_video_facebook(facebook_id, access_token, media_url, caption)
-        _check(
-            _post(
-                f"https://graph.facebook.com/v25.0/{facebook_id}/photos",
-                data={"url": image_url, "caption": caption, "access_token": access_token},
-            ),
-            "FB /photos (post image)",
-        )
+            return publish_video_facebook(facebook_id, access_token, media_url, caption,
+                                          resume=resume_of("facebook"), save=save)
+        _facebook_photo(facebook_id, access_token, image_url, caption,
+                        "FB /photos (post image)", resume_of("facebook"), save)
         return True
 
     def _video_story_source():
@@ -2028,7 +2414,8 @@ for payload_file in payload_dir.glob("*.json"):
         # Chaque slide en Story, dans l'ordre (cf. influencer/CLAUDE.md §5.10 C11).
         actions["instagram_story"] = lambda: _publish_story_series(
             lambda u: _publish_ig_story(instagram_id, access_token, u, "Story slide"),
-            story_children or children, "Story slide Instagram")
+            story_children or children, "Story slide Instagram",
+            sent=sent_stories("instagram_story"), on_sent=save)
     elif media_type == "CAROUSEL" and ig_story_url:
         # Story dérivée du carousel (cf. influencer/CLAUDE.md §5.10 C11).
         actions["instagram_story"] = lambda: _publish_ig_story(
@@ -2053,7 +2440,8 @@ for payload_file in payload_dir.glob("*.json"):
     def _do_facebook_story():
         if media_type == "CAROUSEL" and story_slides:
             return _publish_story_series(
-                _fb_story, story_children or fb_children, "Story slide Facebook")
+                _fb_story, story_children or fb_children, "Story slide Facebook",
+                sent=sent_stories("facebook_story"), on_sent=save)
         return _fb_story(_video_story_source() if media_type == "VIDEO" else fb_story_src)
 
     if facebook_id and (media_type != "IMAGE" or image_url):
@@ -2063,7 +2451,8 @@ for payload_file in payload_dir.glob("*.json"):
 
     def _do_threads():
         ok, post_id = publish_threads(
-            threads_id, threads_token, media_type, media_url, children, threads_text)
+            threads_id, threads_token, media_type, media_url, children, threads_text,
+            resume=resume_of("threads"), save=save)
         # Même raison que `instagram_media_id` : lu par 📈 Performances (§5.27 PF3).
         if post_id:
             payload["threads_media_id"] = post_id
@@ -2123,10 +2512,7 @@ for payload_file in payload_dir.glob("*.json"):
             # NI succès NI échec : la cible reste à reprendre, aucune tentative
             # consommée, aucun nettoyage autorisé — et la boucle CONTINUE, pour
             # que YouTube parte même quand TikTok patiente.
-            if pending.alert:
-                _fail(f"{folder}: {label} {pub_id} -> {pending}")
-            else:
-                print(f"[{pub_id}] [WAIT] {label} : {pending}")
+            _report_pending(payload, name, label, folder, pub_id, pending)
             # L'état écrit par la cible (post_id, statut, doute) doit survivre à
             # un runner tué juste après.
             _write_payload_state(payload_file, payload, state)
@@ -2146,11 +2532,14 @@ for payload_file in payload_dir.glob("*.json"):
                 print(f"[{pub_id}] [OK] {label} publié ({media_type})")
             (payload.get("fetch_wait_since") or {}).pop(name, None)
             (payload.get("alerted") or {}).pop(name, None)
+            (payload.get("alerted") or {}).pop(f"{name}:pending", None)
         else:
             reason = error if error is not None else "échec signalé"
             urls = _payload_media_urls(payload)
-            media_ok = (not _is_auth_error(error) and bool(urls)
-                        and all(_media_readable(u) for u in urls))
+            # Seul l'échec de téléchargement PRÉVU mérite l'attente (F3, F4) : le
+            # reste compte, et une Story n'attend jamais.
+            media_ok = (_may_wait_on_meta(name, error) and not _is_auth_error(error)
+                        and bool(urls) and all(_media_readable(u) for u in urls))
             if _fetch_wait(payload, name, media_ok, int(time.time())):
                 # Nos médias sont lisibles : Meta n'a pas su les télécharger.
                 # Attente sans tentative consommée, dashboard seulement.
@@ -2270,31 +2659,30 @@ for payload_file in payload_dir.glob("*.json"):
         print(f"[WARN] Erreur nettoyage média : {_del_exc}")
 
 
+if _previous:
+    _checkpoint(_previous)
+
+
 # ==========================================
 # FINALISATION : DASHBOARD ET GIT
 # ==========================================
 
-# 1. Générer le Dashboard avec les fichiers RESTANTS
-generate_dashboard(payload_dir, len(published), run_errors=errors, run_warnings=warn_msgs)
+# 1. Générer le Dashboard avec les fichiers RESTANTS — il ne doit JAMAIS empêcher
+# le commit de l'état (audit 19/12/2026 F5).
+try:
+    generate_dashboard(payload_dir, len(published), run_errors=errors, run_warnings=warn_msgs)
+except Exception as _dash_exc:
+    _fail(f"Dashboard non généré : {_dash_exc}")
 
-# 2. Un seul Commit & Push pour tout le run
+# 2. Dernier commit : dashboard et reliquat (l'état de chaque payload est déjà parti)
 if DRY_RUN:
     print("[DRY] Commit et push ignorés (simulation).")
 else:
-    try:
-        subprocess.run(["git", "config", "user.name", "github-actions"], cwd=base_dir, check=True)
-        subprocess.run(["git", "config", "user.email", "actions@github.com"], cwd=base_dir, check=True)
-        subprocess.run(["git", "add", "-A"], cwd=base_dir, check=True)
-        status = subprocess.run(["git", "status", "--porcelain"], cwd=base_dir, capture_output=True, text=True)
-        if status.stdout:
-            subprocess.run(["git", "commit", "-m", "🤖 Update dashboard & published status"], cwd=base_dir, check=True)
-            subprocess.run(["git", "pull", "--no-rebase"], cwd=base_dir, check=True)
-            subprocess.run(["git", "push"], cwd=base_dir, check=True)
-            print("[START] GitHub mis à jour avec succès.")
-        else:
-            print("∅ Aucun changement à commit.")
-    except Exception as e:
-        print(f"[WARN] Erreur Git : {e}")
+    _git_failure = _commit_and_push("🤖 Update dashboard & published status")
+    if _git_failure:
+        _fail(f"Git : {_git_failure}")
+    else:
+        print("[START] GitHub à jour.")
 
 # --- Rapport final ---
 if errors:
