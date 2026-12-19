@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "dce26b09-818e-4132-bda1-c8a90e1dc1f9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_dce26b09_video_2756.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "omg prof just did that\nhe really thought he could speed through the halls without a warning 💀\nwho’s getting turned to stone next?",
+  "next_time": 1798286400,
+  "storage": "release",
+  "threads_caption": "omg prof just did that\nhe really thought he could speed through the halls without a warning 💀\nwho’s getting turned to stone next?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
