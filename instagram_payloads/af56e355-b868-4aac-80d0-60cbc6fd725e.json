@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "af56e355-b868-4aac-80d0-60cbc6fd725e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_af56e355_video_19583.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "thought there was a literal subway tunnel opening under me 😱😭\n\n#travelfail #streetart #jerusalem #pranked",
+  "next_time": 1798313400,
+  "storage": "release",
+  "threads_caption": "thought there was a literal subway tunnel opening under me\n\n😱😭 #travelfail",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
