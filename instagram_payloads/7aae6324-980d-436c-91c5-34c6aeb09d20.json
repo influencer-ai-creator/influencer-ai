@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "7aae6324-980d-436c-91c5-34c6aeb09d20",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_7aae6324_video_2328.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i just found this clip my friend sent of me at that cafe in bordeaux, and i remember the moment i felt someone watching me.\nshe was probably telling me about her new promotion 🥂\nwhat do you think she was saying?\n#bordeaux #cafeculture #caught #secretmoment",
+  "next_time": 1798279200,
+  "storage": "release",
+  "threads_caption": "i just found this clip my friend sent of me at that cafe in bordeaux, and i remember the moment i felt someone watching me.\nshe was probably telling me about her new promotion 🥂\nwhat do you think she was saying?\n\n#bordeaux",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
