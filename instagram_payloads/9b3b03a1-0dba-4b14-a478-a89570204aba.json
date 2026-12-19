@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "9b3b03a1-0dba-4b14-a478-a89570204aba",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9b3b03a1_video_2695.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i'm literally moving to another country now.\nher face is actually sending me 💀\nsomeone tell me how to survive this.",
+  "next_time": 1798317000,
+  "storage": "release",
+  "threads_caption": "i'm literally moving to another country now.\nher face is actually sending me 💀\nsomeone tell me how to survive this.",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
