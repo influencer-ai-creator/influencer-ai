@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "17729d48-7931-4611-acec-a0efb9a25c54",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_17729d48_video_2821.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Honestly? I don't want the pizza. I just wanted to see you.\n\nHe didn't say a word, but he definitely didn't leave. 😏\n\n#PragueNights #StudentLife #MidnightSnacks",
+  "next_time": 1798403400,
+  "storage": "release",
+  "threads_caption": "Honestly? I don't want the pizza. I just wanted to see you.\n\nHe didn't say a word, but he definitely didn't leave.\n\n😏 #PragueNights",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
