@@ -477,7 +477,7 @@ def _story_video_url(source: str, folder: str, pub_id: str) -> str:
 # CIBLES DE PUBLICATION — reprise par plateforme
 # ==========================================
 #
-# EXIGENCES (voir aussi influencer/docs/rules/5.06-publishing-scheduling.md Pb6ter) :
+# EXIGENCES (voir aussi docs/rules/5.06-publishing-scheduling.md Pb6ter) :
 #   1. Chaque réseau a des tentatives INDÉPENDANTES. Un échec Threads ne
 #      republie jamais Instagram ni Facebook.
 #   2. Le payload (et ses assets Release) n'est nettoyé que lorsque toutes les
@@ -2108,7 +2108,7 @@ def _buffer_input(platform, payload, channel_id, media_url, pub_id):
         "schedulingType": "automatic",
         "mode":           "shareNow",
         "text":           (text or payload.get("caption") or "")[:BUFFER_TEXT_LIMITS[platform]],
-        "source":         f"influencer:{pub_id}:{platform}",
+        "source":         f"publisher:{pub_id}:{platform}",
         "assets":         [{"video": {"url": media_url,
                                       "metadata": {"thumbnailOffset": 1000}}}],
     }
@@ -2411,13 +2411,13 @@ for payload_file in payload_dir.glob("*.json"):
         actions["instagram_story"] = lambda: publish_video_story(
             instagram_id, access_token, _video_story_source())
     elif media_type == "CAROUSEL" and story_slides:
-        # Chaque slide en Story, dans l'ordre (cf. influencer/CLAUDE.md §5.10 C11).
+        # Chaque slide en Story, dans l'ordre (cf. §5.10 C11).
         actions["instagram_story"] = lambda: _publish_story_series(
             lambda u: _publish_ig_story(instagram_id, access_token, u, "Story slide"),
             story_children or children, "Story slide Instagram",
             sent=sent_stories("instagram_story"), on_sent=save)
     elif media_type == "CAROUSEL" and ig_story_url:
-        # Story dérivée du carousel (cf. influencer/CLAUDE.md §5.10 C11).
+        # Story dérivée du carousel (cf. §5.10 C11).
         actions["instagram_story"] = lambda: _publish_ig_story(
             instagram_id, access_token, ig_story_url, "Story carousel")
 
