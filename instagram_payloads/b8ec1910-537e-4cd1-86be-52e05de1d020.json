@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b8ec1910-537e-4cd1-86be-52e05de1d020",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b8ec1910_video_19690.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "a Moroccan riad lounge in marrakech and the second she caught them filming.\nshe was probably sharing a secret about her day 🤫\nwhat do you think she was saying?\n#marrakech #travel #summernights",
+  "next_time": 1798399800,
+  "storage": "release",
+  "threads_caption": "a Moroccan riad lounge in marrakech and the second she caught them filming.\nshe was probably sharing a secret about her day 🤫\nwhat do you think she was saying?\n\n#marrakech",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
