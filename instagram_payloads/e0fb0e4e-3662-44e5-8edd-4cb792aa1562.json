@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "e0fb0e4e-3662-44e5-8edd-4cb792aa1562",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_e0fb0e4e_video_2365.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i honestly thought i was going to drop into a pirate's treasure chest 🏴‍☠️😱 #streetart #london #fail",
+  "next_time": 1798365600,
+  "storage": "release",
+  "threads_caption": "i honestly thought i was going to drop into a pirate's treasure chest\n\n🏴‍☠️😱 #streetart",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
