@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "c52e1129-c7ab-451a-a441-687b4d8d8b06",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_c52e1129_video_19705.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger just approached me in the boutique and asked if I'd try on a piece of lingerie for him...\n\nIt turned out to be such a funny and sweet interaction! ☀️🌸✨\n\n#AmalfiCoast #SummerShopping #UnexpectedMoments",
+  "next_time": 1798369200,
+  "storage": "release",
+  "threads_caption": "A stranger just approached me in the boutique and asked if I'd try on a piece of lingerie for him...\n\nIt turned out to be such a funny and sweet interaction!\n\n☀️🌸✨ #AmalfiCoast",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
