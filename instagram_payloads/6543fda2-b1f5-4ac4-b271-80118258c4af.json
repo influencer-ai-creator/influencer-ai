@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "6543fda2-b1f5-4ac4-b271-80118258c4af",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6543fda2_video_2831.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "\"I'm a bit confused about the fit of my sister's gift,\" he whispered the moment the hall cleared.\n\nLet's just say we found a much more... private way to find the right size. 🍂✨😉\n\n#afterclass #privatelesson #hiddenstudies",
+  "next_time": 1798372800,
+  "storage": "release",
+  "threads_caption": "\"I'm a bit confused about the fit of my sister's gift,\" he whispered the moment the hall cleared.\n\nLet's just say we found a much more... private way to find the right size.\n\n🍂✨😉 #afterclass",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
