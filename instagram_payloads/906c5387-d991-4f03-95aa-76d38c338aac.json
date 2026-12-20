@@ -1,0 +1,43 @@
+{
+  "compte": "influencer",
+  "pub_id": "906c5387-d991-4f03-95aa-76d38c338aac",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_05.jpg"
+  ],
+  "caption": "Okay, I tried out five looks and my poor phone ring light has opinions 😌 Tell me which number goes in slot one — 1 to 5, be decisive! #pickmyfit #characterselect #fitcheck",
+  "next_time": 1798394400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_fb_reel_2507.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_story_slide_2507_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_906c5387_slide_2507_05.jpg"
+  ],
+  "threads_caption": "Okay, I tried out five looks and my poor phone ring light has opinions 😌 Tell me which number goes in slot one — 1 to 5, be decisive!\n\n#pickmyfit",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
