@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "03281fe8-81d2-4883-803b-b401f9261c46",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_03281fe8_video_2189.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The rain here isn't just water, it's part of the vibe.\nIt’s freezing but the neon keeps the heat alive. 🌧️✨\nDo you prefer the rain or the neon?",
+  "next_time": 1798389000,
+  "storage": "release",
+  "threads_caption": "The rain here isn't just water, it's part of the vibe.\nIt’s freezing but the neon keeps the heat alive. 🌧️✨\nDo you prefer the rain or the neon?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
