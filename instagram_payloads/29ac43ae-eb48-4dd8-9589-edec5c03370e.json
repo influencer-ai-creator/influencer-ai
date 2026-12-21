@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "29ac43ae-eb48-4dd8-9589-edec5c03370e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_29ac43ae_video_2434.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I caught you trying to skip me, so I had to make sure you stayed put. 😜\n\nHe’s definitely going to be thinking about this for a while now... ✨\n\n#AmalfiCoast #Italy #TravelVibes",
+  "next_time": 1798452000,
+  "storage": "release",
+  "threads_caption": "I caught you trying to skip me, so I had to make sure you stayed put. 😜\n\nHe’s definitely going to be thinking about this for a while now...\n\n✨ #AmalfiCoast",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}

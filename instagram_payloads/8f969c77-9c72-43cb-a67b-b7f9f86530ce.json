@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "8f969c77-9c72-43cb-a67b-b7f9f86530ce",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_8f969c77_video_2247.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He thought I was a toy he could just play with, but I only give what I want to give.\nHe's still pressing that button like it’s going to change my mind. 🙄🚫\nShould I let him keep trying or just stay in here?",
+  "next_time": 1798475400,
+  "storage": "release",
+  "threads_caption": "He thought I was a toy he could just play with, but I only give what I want to give.\nHe's still pressing that button like it’s going to change my mind. 🙄🚫\nShould I let him keep trying or just stay in here?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}

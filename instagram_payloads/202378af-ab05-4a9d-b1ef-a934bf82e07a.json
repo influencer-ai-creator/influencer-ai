@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "202378af-ab05-4a9d-b1ef-a934bf82e07a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_202378af_video_2458.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The actor came home and found me doing the housework on his set, in my maid outfit.\n\n\"Consider the soup served, and yourself... dessert. 😋✨\"\n\n#SitcomLife #MaidVibes #BehindTheScenes #StudioMagic",
+  "next_time": 1798480800,
+  "storage": "release",
+  "threads_caption": "The actor came home and found me doing the housework on his set, in my maid outfit.\n\n\"Consider the soup served, and yourself... dessert.\n\n😋✨\" #SitcomLife",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
