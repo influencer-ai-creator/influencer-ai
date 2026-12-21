@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "0821f427-f349-4e17-9a1f-56e1f95d3853",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_0821f427_video_2761.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "just happened.\ni’m actually shaking right now 😳\nwho would’ve thought a lecture would go like this?",
+  "next_time": 1798489800,
+  "storage": "release",
+  "threads_caption": "just happened.\ni’m actually shaking right now 😳\nwho would’ve thought a lecture would go like this?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
