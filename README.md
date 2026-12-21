@@ -1,13 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 21/12/2026 20:42:30
-
-## ⚠️ Avertissements (best effort, non bloquants)
-
-- `university: Story Instagram 6ffa6d85-93c0-4f67-81c5-e27bc11673a1 -> Command '['sudo', 'apt-get', 'install', '-y', 'ffmpeg']' timed out after 300 seconds`
-- `university: Story Facebook 6ffa6d85-93c0-4f67-81c5-e27bc11673a1 -> installation FFmpeg échouée : E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 2717 (apt-get)
-E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
-`
+✅ **Dernier run sans erreur** — 21/12/2026 22:31:31
 
 📦 **Total publiés historiquement :** 4786
 
