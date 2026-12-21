@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "9cfd832b-52b6-4478-9741-04b6335772d6",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_9cfd832b_video_19774.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Museum day. Someone said no, and of course I touched it anyway. Oops 🙈✨ #oops #NaturalHistoryMuseum #DoNotTouch",
+  "next_time": 1798455600,
+  "storage": "release",
+  "threads_caption": "Museum day. Someone said no, and of course I touched it anyway. Oops\n\n🙈✨ #oops",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
