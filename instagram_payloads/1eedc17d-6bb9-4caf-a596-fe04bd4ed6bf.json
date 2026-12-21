@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "1eedc17d-6bb9-4caf-a596-fe04bd4ed6bf",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_1eedc17d_video_2883.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "they wrote it on a little plate. i read it four times. i still touched it. i am so sorry 🎃🍂 #notouch #iamaid #botanyhour #sorrynotsorry",
+  "next_time": 1798459200,
+  "storage": "release",
+  "threads_caption": "they wrote it on a little plate. i read it four times. i still touched it. i am so sorry\n\n🎃🍂 #notouch",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
