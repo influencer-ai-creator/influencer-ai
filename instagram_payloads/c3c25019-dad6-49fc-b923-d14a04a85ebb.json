@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "c3c25019-dad6-49fc-b923-d14a04a85ebb",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_c3c25019_video_19611.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Finding sweetness in the heart of the desert. 🌴✨ #SiwaOasis #DesertEscape #TravelVibes",
+  "next_time": 1798486200,
+  "storage": "release",
+  "threads_caption": "Finding sweetness in the heart of the desert.\n\n🌴✨ #SiwaOasis",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
