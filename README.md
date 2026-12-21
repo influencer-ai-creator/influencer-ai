@@ -1,8 +1,8 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 21/12/2026 11:05:21
+✅ **Dernier run sans erreur** — 21/12/2026 12:05:20
 
-📦 **Total publiés historiquement :** 4781
+📦 **Total publiés historiquement :** 4782
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
@@ -11,7 +11,7 @@
 | GRACE_STORY | **2** | 22/12 12:40 | 23/12 17:20 | ⚠️ **1 j** | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_f176fa83_video_242.mp4' target='_blank'>🎬</a> |
 | INFLUENCER | **15** | 21/12 19:00 | 28/12 19:00 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_dbb050b6_video_2536.mp4' target='_blank'>🎬</a> |
 | SUNDRESS | **13** | 21/12 20:30 | 27/12 20:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_d373f3f1_video_19747.mp4' target='_blank'>🎬</a> |
-| UNIVERSITY | **14** | 21/12 13:00 | 27/12 21:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_ab855064_video_2881.mp4' target='_blank'>🎬</a> |
+| UNIVERSITY | **13** | 21/12 21:30 | 27/12 21:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_6ffa6d85_video_2871.mp4' target='_blank'>🎬</a> |
 
 > ⚠️ **File bientôt vide** (moins de 3 jours de programmation) : **GRACE_STORY** (1 j) — pense à générer de nouveaux posts.
 
