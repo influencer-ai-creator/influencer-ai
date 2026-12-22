@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "25881ffb-ba5e-4fe3-b857-04862262498f",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_25881ffb_video_2806.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I pulled him out of the silence and into my world, and I didn't want to let him go. \n\nHe was breathless and completely surrendered to the moment. 🫠✨\n\nTag the friend who would be brave enough to press the button.\n\n#Oakhaven #MagicUniversity #BotanicalAlchemy",
+  "next_time": 1798545600,
+  "storage": "release",
+  "threads_caption": "I pulled him out of the silence and into my world, and I didn't want to let him go. \n\nHe was breathless and completely surrendered to the moment. 🫠✨\n\nTag the friend who would be brave enough to press the button.\n\n#Oakhaven",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
