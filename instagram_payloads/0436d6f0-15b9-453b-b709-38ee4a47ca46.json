@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "0436d6f0-15b9-453b-b709-38ee4a47ca46",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_0436d6f0_video_2087.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Took the scenic route home tonight.\nMy knees aren't as fond of the landing as I am 😅🏃‍♀️\nWhat's your preferred way to beat the traffic?",
+  "next_time": 1798561800,
+  "storage": "release",
+  "threads_caption": "Took the scenic route home tonight.\nMy knees aren't as fond of the landing as I am 😅🏃‍♀️\nWhat's your preferred way to beat the traffic?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
