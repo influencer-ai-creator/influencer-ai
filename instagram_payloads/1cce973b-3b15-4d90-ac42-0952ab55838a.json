@@ -1,0 +1,49 @@
+{
+  "compte": "influencer",
+  "pub_id": "1cce973b-3b15-4d90-ac42-0952ab55838a",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_05.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_06.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_07.jpg"
+  ],
+  "caption": "I’ve been visiting Stonehenge in every single age. ⏳ It’s like time travel but with better outfits! I honestly feel like I belong in every era here. Which photo number do you think suits me best?\n\n#TimeTravel #Stonehenge #HistoryVibes",
+  "next_time": 1798567200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_05.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_06.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_07.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_fb_reel_2375.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_story_slide_2375_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_05.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_06.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1cce973b_slide_2375_07.jpg"
+  ],
+  "threads_caption": "I’ve been visiting Stonehenge in every single age. ⏳ It’s like time travel but with better outfits! I honestly feel like I belong in every era here. Which photo number do you think suits me best?\n\n#TimeTravel",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
