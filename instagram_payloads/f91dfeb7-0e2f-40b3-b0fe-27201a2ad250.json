@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "f91dfeb7-0e2f-40b3-b0fe-27201a2ad250",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f91dfeb7_video_2853.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "She caught me filming during the lecture, came to my desk, and instead of taking my phone she gave a tiny mock curtsy and pointed at me like she was about to mark absent — I deserve it 📚 ✨. Tag the friend who would have filmed too. #DarkAcademia #MagicSchool #CaughtFilming",
+  "next_time": 1798576200,
+  "storage": "release",
+  "threads_caption": "She caught me filming during the lecture, came to my desk, and instead of taking my phone she gave a tiny mock curtsy and pointed at me like she was about to mark absent — I deserve it 📚 ✨. Tag the friend who would have filmed too.\n\n#DarkAcademia",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
