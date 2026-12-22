@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "e2807a0a-4afa-4a1f-a1f2-ae98a158a2e4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e2807a0a_video_2252.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I decided to break the fourth wall tonight.\nHe looked completely paralyzed, his jaw practically hitting the floor 😳😲.\nDid I catch you off guard?",
+  "next_time": 1798531200,
+  "storage": "release",
+  "threads_caption": "I decided to break the fourth wall tonight.\nHe looked completely paralyzed, his jaw practically hitting the floor 😳😲.\nDid I catch you off guard?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
