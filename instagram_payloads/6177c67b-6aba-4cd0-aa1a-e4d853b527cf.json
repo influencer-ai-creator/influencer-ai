@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "6177c67b-6aba-4cd0-aa1a-e4d853b527cf",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_6177c67b_video_19738.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "First day in the new office, and the whole place already feels like a bright summer break. Crisp cotton, warm floor, coffee at the end of the aisle — I think this desk and I are going to get along. ☀️ 🌸\n#NewJob #SummerInOffice",
+  "next_time": 1798572600,
+  "storage": "release",
+  "threads_caption": "First day in the new office, and the whole place already feels like a bright summer break. Crisp cotton, warm floor, coffee at the end of the aisle — I think this desk and I are going to get along.\n\n☀️ 🌸 #NewJob",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
