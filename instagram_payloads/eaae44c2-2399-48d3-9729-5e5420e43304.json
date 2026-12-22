@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "eaae44c2-2399-48d3-9729-5e5420e43304",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_eaae44c2_video_19564.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "When the beat hits, the world just fades away. 🎶 There’s nothing like losing yourself in your favorite track, just dancing like nobody’s watching (even though I know you are 😉). Pure vibes and pure passion today. ✨💃 #HomeVibes #MusicLover #DanceItOut #Mood",
+  "next_time": 1798542000,
+  "storage": "release",
+  "threads_caption": "When the beat hits, the world just fades away. 🎶 There’s nothing like losing yourself in your favorite track, just dancing like nobody’s watching (even though I know you are 😉). Pure vibes and pure passion today.\n\n✨💃 #HomeVibes",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
