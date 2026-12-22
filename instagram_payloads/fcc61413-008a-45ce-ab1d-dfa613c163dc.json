@@ -1,0 +1,40 @@
+{
+  "compte": "influencer",
+  "pub_id": "fcc61413-008a-45ce-ab1d-dfa613c163dc",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_04.jpg"
+  ],
+  "caption": "Rome · Il Gabbiano. Still recovering from last night, but honestly, it was worth every second. ✨ We finally made it to the city! Which photo is your favorite? 1, 2, 3, 4, or 5? \n\n#RomeNights #GirlTrip #CityLights",
+  "next_time": 1798538400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_fb_reel_2155.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_story_slide_2155_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_04.jpg"
+  ],
+  "threads_caption": "Rome · Il Gabbiano. Still recovering from last night, but honestly, it was worth every second. ✨ We finally made it to the city! Which photo is your favorite? 1, 2, 3, 4, or 5?\n\n#RomeNights",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
