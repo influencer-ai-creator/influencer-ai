@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "5a815f50-aa63-4fb3-8bac-d7ae0e61e18e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_5a815f50_video_2461.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i think my mirror is starting to play pranks on me... i'm genuinely spooked ☀️✨\n\n#mirrors #homevibe #magicmoment",
+  "next_time": 1798624800,
+  "storage": "release",
+  "threads_caption": "i think my mirror is starting to play pranks on me... i'm genuinely spooked\n\n☀️✨ #mirrors",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
