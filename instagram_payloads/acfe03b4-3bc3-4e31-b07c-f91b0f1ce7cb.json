@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "acfe03b4-3bc3-4e31-b07c-f91b0f1ce7cb",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_acfe03b4_video_2299.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just trying to finish this data dump when a creep tried to get too close. My little gadget handled him nicely. 💅✨ #cybercity #nightlife #techvibes",
+  "next_time": 1798648200,
+  "storage": "release",
+  "threads_caption": "Just trying to finish this data dump when a creep tried to get too close. My little gadget handled him nicely.\n\n💅✨ #cybercity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
