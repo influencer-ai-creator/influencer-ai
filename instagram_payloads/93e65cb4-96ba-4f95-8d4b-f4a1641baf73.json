@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "93e65cb4-96ba-4f95-8d4b-f4a1641baf73",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_93e65cb4_video_2593.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "oops.\nit’s a literal crystal forest now 💎⚠️\nwho's paying for the repairs?",
+  "next_time": 1798662600,
+  "storage": "release",
+  "threads_caption": "oops.\nit’s a literal crystal forest now 💎⚠️\nwho's paying for the repairs?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
