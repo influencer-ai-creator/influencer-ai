@@ -1,0 +1,34 @@
+{
+  "compte": "university",
+  "pub_id": "175c96ce-df66-42ea-a167-fdc7134cb7a0",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_02.jpg"
+  ],
+  "caption": "Ski trip with my class and our teacher! 🏔️ Studying for winter exams at the mountain resort. So cozy! 📚✨ #StudyGram #WinterVibes",
+  "next_time": 1798632000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_fb_reel_2791.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_story_slide_2791_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_175c96ce_slide_2791_02.jpg"
+  ],
+  "threads_caption": "Ski trip with my class and our teacher! 🏔️ Studying for winter exams at the mountain resort. So cozy!\n\n📚✨ #StudyGram",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
