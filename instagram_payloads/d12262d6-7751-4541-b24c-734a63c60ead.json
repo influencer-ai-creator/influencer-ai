@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "d12262d6-7751-4541-b24c-734a63c60ead",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_d12262d6_video_2413.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger hit me with a snowball, so I decided to give him a souvenir. \n\nHe’s still trying to find his way back up. 😂\n\n#Reine #Norway #WinterMagic",
+  "next_time": 1798653600,
+  "storage": "release",
+  "threads_caption": "A stranger hit me with a snowball, so I decided to give him a souvenir. \n\nHe’s still trying to find his way back up.\n\n😂 #Reine",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
