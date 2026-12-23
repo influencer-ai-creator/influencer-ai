@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "7c21ea34-4e06-4ace-b2a3-8788caa3945c",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_7c21ea34_video_19473.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Walking into the desert sunset in Cairo. The heat is perfect and the vibe is even better. ✨💃 #CairoNights #TravelDiaries",
+  "next_time": 1798659000,
+  "storage": "release",
+  "threads_caption": "Walking into the desert sunset in Cairo. The heat is perfect and the vibe is even better.\n\n✨💃 #CairoNights",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
