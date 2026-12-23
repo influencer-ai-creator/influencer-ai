@@ -1,0 +1,37 @@
+{
+  "compte": "sundress",
+  "pub_id": "5f5a9da8-6683-4c4b-a2c0-dc3ae70161d9",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_03.jpg"
+  ],
+  "caption": "I'm in Nice and honestly, I can't decide which one to keep! I need your help to pick the winner for my trip. Tell me the number below!",
+  "next_time": 1798628400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_fb_reel_19458.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_story_slide_19458_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5f5a9da8_slide_19458_03.jpg"
+  ],
+  "threads_caption": "I'm in Nice and honestly, I can't decide which one to keep! I need your help to pick the winner for my trip. Tell me the number below!",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
