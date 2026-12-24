@@ -1,0 +1,37 @@
+{
+  "compte": "influencer",
+  "pub_id": "6ea6c378-1af9-45ac-ae18-0da03cec6849",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_03.jpg"
+  ],
+  "caption": "Finally made it to the Great Wall! 🇨🇳 It was absolutely epic. 📸 Which one of these captures my energy best? 1, 2, 3, or 4? \n\n#GreatWallOfChina #ChinaTravels #GoldenHour",
+  "next_time": 1798711200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_fb_reel_2324.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_story_slide_2324_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_6ea6c378_slide_2324_03.jpg"
+  ],
+  "threads_caption": "Finally made it to the Great Wall! 🇨🇳 It was absolutely epic. 📸 Which one of these captures my energy best? 1, 2, 3, or 4?\n\n#GreatWallOfChina",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
