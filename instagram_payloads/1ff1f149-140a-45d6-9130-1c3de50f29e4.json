@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "1ff1f149-140a-45d6-9130-1c3de50f29e4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_1ff1f149_video_2162.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "This sweater is literally fighting me today.\nI think it’s trying to hide its secrets. 😂\nDo you prefer the cozy look or the \"ready for the night\" vibe?",
+  "next_time": 1798734600,
+  "storage": "release",
+  "threads_caption": "This sweater is literally fighting me today.\nI think it’s trying to hide its secrets. 😂\nDo you prefer the cozy look or the \"ready for the night\" vibe?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
