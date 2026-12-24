@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "1cdbff81-9c6d-4d78-954c-81cd8c9add37",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_1cdbff81_video_2632.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I’m actually speechless... I thought I left my phone on the desk, but I just saw what it caught of the teacher staying behind. I can't believe she did that. #pragueuniversity #caughtoncamera #lecturehall #physics",
+  "next_time": 1798749000,
+  "storage": "release",
+  "threads_caption": "I’m actually speechless... I thought I left my phone on the desk, but I just saw what it caught of the teacher staying behind. I can't believe she did that.\n\n#pragueuniversity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
