@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "dfbd4350-b317-4c0e-92f3-b7fad5b19c3e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_dfbd4350_video_19751.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He asked where I was off to. Just the corner shop for sunscreen, I said, like it was nothing. ☀️ 🌸 ✨ #sundress #holidaymood #offtofetch",
+  "next_time": 1798745400,
+  "storage": "release",
+  "threads_caption": "He asked where I was off to. Just the corner shop for sunscreen, I said, like it was nothing.\n\n☀️ 🌸 ✨ #sundress",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
