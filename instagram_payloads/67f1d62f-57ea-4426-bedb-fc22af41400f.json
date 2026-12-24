@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "67f1d62f-57ea-4426-bedb-fc22af41400f",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_67f1d62f_video_2701.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just checking the ceiling height.\nAlmost took out a gargoyle... 🏛️🚀\nShould I stick to ground travel?",
+  "next_time": 1798718400,
+  "storage": "release",
+  "threads_caption": "Just checking the ceiling height.\nAlmost took out a gargoyle... 🏛️🚀\nShould I stick to ground travel?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
