@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "cde3936c-ed9e-4b42-95d3-b4da93667d7b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_cde3936c_video_2290.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was just enjoying the night air by the water... then everything changed. \n\nShe just completely stole the moment. 🌌💜✨\n\n#CanalQuay #CityLights #UnexpectedMoments",
+  "next_time": 1798704000,
+  "storage": "release",
+  "threads_caption": "I was just enjoying the night air by the water... then everything changed. \n\nShe just completely stole the moment.\n\n🌌💜✨ #CanalQuay",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
