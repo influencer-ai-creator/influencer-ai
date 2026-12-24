@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "9653d810-0a92-4ece-b392-ff563386b91b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_9653d810_video_2472.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "just looking for some quiet inspiration 📖 #parislibrary #studymode #outfitoftheday",
+  "next_time": 1798740000,
+  "storage": "release",
+  "threads_caption": "just looking for some quiet inspiration\n\n📖 #parislibrary",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
