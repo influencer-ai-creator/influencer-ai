@@ -1,0 +1,20 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "75ee26c9-d797-4814-b891-d6607bf76e71",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_75ee26c9_video_2384.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Missed the ball drop and caught the last train out of 2026 like a dramatic cliché.\nNext stop: 2027, new lights and fresh luck ✨🚂\nWhat are you leaving on the platform?",
+  "next_time": 1798754400,
+  "storage": "release",
+  "new_year": true,
+  "threads_caption": "Missed the ball drop and caught the last train out of 2026 like a dramatic cliché.\nNext stop: 2027, new lights and fresh luck ✨🚂\nWhat are you leaving on the platform?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
