@@ -1,0 +1,41 @@
+{
+  "compte": "university",
+  "pub_id": "df15f9d6-4a79-4892-b7c9-ea63df535adb",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_04.jpg"
+  ],
+  "caption": "Our class and our teacher ended 2026 and began 2027 together at the university ball 📚 🍂 ✨ There was a countdown, one dramatic balloon rescue, and far too many sparkly sideway glances. Which photo sums up your own 2026? Tell me by its number.\n#NewYear #UniversityBall #ClassMemories",
+  "next_time": 1798754400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_fb_reel_2905.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_story_slide_2905_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_df15f9d6_slide_2905_04.jpg"
+  ],
+  "new_year": true,
+  "threads_caption": "Our class and our teacher ended 2026 and began 2027 together at the university ball 📚 🍂 ✨ There was a countdown, one dramatic balloon rescue, and far too many sparkly sideway glances. Which photo sums up your own 2026? Tell me by its number.\n\n#NewYear",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
