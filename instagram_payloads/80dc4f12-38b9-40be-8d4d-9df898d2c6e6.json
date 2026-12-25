@@ -1,0 +1,20 @@
+{
+  "compte": "sundress",
+  "pub_id": "80dc4f12-38b9-40be-8d4d-9df898d2c6e6",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_80dc4f12_video_19795.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "One second left in 2026 — and I spent it kissing a stranger. ✨\nThen the bulbs turned into a 7, the sky went off all at once, and 2027 arrived with sand in my hair and my cheeks far too hot to sit down. 🌸\n#newyearseve #beachnight #hello2027",
+  "next_time": 1798754400,
+  "storage": "release",
+  "new_year": true,
+  "threads_caption": "One second left in 2026 — and I spent it kissing a stranger. ✨\nThen the bulbs turned into a 7, the sky went off all at once, and 2027 arrived with sand in my hair and my cheeks far too hot to sit down.\n\n🌸 #newyearseve",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}

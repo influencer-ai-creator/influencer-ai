@@ -1,0 +1,20 @@
+{
+  "compte": "influencer",
+  "pub_id": "5e628071-dc65-459e-8b2b-f7f2e9063112",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_5e628071_video_2578.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i was fully convinced the street had swallowed me and i was about to arrive in 2027 headfirst 😱🕳️ bye 2026, you were something. hello 2027, take my hand ✨ #newyeareve #krakow #3dart #chalkart #goodbye2026",
+  "next_time": 1798754400,
+  "storage": "release",
+  "new_year": true,
+  "threads_caption": "i was fully convinced the street had swallowed me and i was about to arrive in 2027 headfirst 😱🕳️ bye 2026, you were something. hello 2027, take my hand\n\n✨ #newyeareve",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
