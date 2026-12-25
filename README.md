@@ -1,10 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 25/12/2026 20:41:10
-
-## ⚠️ Avertissements (best effort, non bloquants)
-
-- `university: Story Instagram a85cb880-e87d-4c6a-879f-a432040eebd2 -> échec signalé`
+✅ **Dernier run sans erreur** — 25/12/2026 21:32:38
 
 📦 **Total publiés historiquement :** 4822
 
