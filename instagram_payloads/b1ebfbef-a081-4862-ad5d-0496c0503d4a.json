@@ -1,0 +1,43 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "b1ebfbef-a081-4862-ad5d-0496c0503d4a",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_05.jpg"
+  ],
+  "caption": "Freezing out there, honestly — the rain came in sideways the whole way up the tower. In now, kettle on, lamp warm. Six photos before the cold gets bored of me 🌃💜✨",
+  "next_time": 1798876800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_fb_reel_2404.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_story_slide_2404_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_b1ebfbef_slide_2404_05.jpg"
+  ],
+  "threads_caption": "Freezing out there, honestly — the rain came in sideways the whole way up the tower. In now, kettle on, lamp warm. Six photos before the cold gets bored of me 🌃💜✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
