@@ -1,0 +1,43 @@
+{
+  "compte": "influencer",
+  "pub_id": "15d10414-9335-49ea-8d2c-a4208c0a99f6",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_05.jpg"
+  ],
+  "caption": "The Italian sun feels like a permanent hug on my skin. Just soaking up every second of this freedom and the salty air. ☀️🌴 #AmalfiCoast #ItalyTravel #GoldenHour",
+  "next_time": 1798912800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_fb_reel_2352.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_story_slide_2352_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_15d10414_slide_2352_05.jpg"
+  ],
+  "threads_caption": "The Italian sun feels like a permanent hug on my skin. Just soaking up every second of this freedom and the salty air.\n\n☀️🌴 #AmalfiCoast",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
