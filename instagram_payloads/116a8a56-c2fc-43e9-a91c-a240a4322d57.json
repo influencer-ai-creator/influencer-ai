@@ -1,0 +1,43 @@
+{
+  "compte": "university",
+  "pub_id": "116a8a56-c2fc-43e9-a91c-a240a4322d57",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_05.jpg"
+  ],
+  "caption": "Back in my flat after a freezing day of classes. My notes are cold, the radiator is roaring, and I saved six tiny looks for us. Tea first, then sparkle? 📚 🍂 ✨",
+  "next_time": 1798891200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_fb_reel_2915.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_story_slide_2915_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_116a8a56_slide_2915_05.jpg"
+  ],
+  "threads_caption": "Back in my flat after a freezing day of classes. My notes are cold, the radiator is roaring, and I saved six tiny looks for us. Tea first, then sparkle? 📚 🍂 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
