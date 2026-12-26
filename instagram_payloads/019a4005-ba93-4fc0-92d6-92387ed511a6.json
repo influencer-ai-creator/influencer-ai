@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "019a4005-ba93-4fc0-92d6-92387ed511a6",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_019a4005_video_2514.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "First day at the new job and I wore this little chocolate-brown micro dress like it was a professional uniform ☀️ Walked down the whole aisle, coffee at the end, three men forgetting their keyboards entirely 😂 Consider dress code sorted ✨ #newjob #officestyle #microdress #mondaymood",
+  "next_time": 1798884000,
+  "storage": "release",
+  "threads_caption": "First day at the new job and I wore this little chocolate-brown micro dress like it was a professional uniform ☀️ Walked down the whole aisle, coffee at the end, three men forgetting their keyboards entirely 😂 Consider dress code sorted\n\n✨ #newjob",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
