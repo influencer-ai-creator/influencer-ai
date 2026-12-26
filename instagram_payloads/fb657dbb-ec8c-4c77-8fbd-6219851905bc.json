@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "fb657dbb-ec8c-4c77-8fbd-6219851905bc",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fb657dbb_video_2193.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just trying to get my vitamins before heading out. \nThis district's infrastructure is really testing my patience today 🙄💨 \nWho else has to dodge city malfunctions every morning?",
+  "next_time": 1798907400,
+  "storage": "release",
+  "threads_caption": "Just trying to get my vitamins before heading out. \nThis district's infrastructure is really testing my patience today 🙄💨 \nWho else has to dodge city malfunctions every morning?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
