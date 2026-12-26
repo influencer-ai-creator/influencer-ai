@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "d12eff4a-0c87-43f3-9a3f-6d6e32e2b53f",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_d12eff4a_video_19522.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just touched down in Mykonos. The energy here is everything. ✨ Ready for the magic to happen. #MykonosMagic #TravelStyle",
+  "next_time": 1798918200,
+  "storage": "release",
+  "threads_caption": "Just touched down in Mykonos. The energy here is everything. ✨ Ready for the magic to happen.\n\n#MykonosMagic",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
