@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "1a7e9744-968d-4da5-82b8-b9cc433666f1",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_1a7e9744_video_2823.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Caught her in the hall again.\nShe didn't even blink before turning him into a statue. 😂💀\nWho else thinks she’s a bit too quick with that wand?",
+  "next_time": 1798921800,
+  "storage": "release",
+  "threads_caption": "Caught her in the hall again.\nShe didn't even blink before turning him into a statue. 😂💀\nWho else thinks she’s a bit too quick with that wand?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
