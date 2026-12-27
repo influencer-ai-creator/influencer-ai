@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "02334370-198b-4a43-8eb1-2faf6fb65846",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_02334370_video_2850.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The last row had just emptied and he came up the aisle with his phone in one hand and a plastic hanger in the other, and asked, very politely, if I would try it on. 📚 I told him, quite seriously, that I am his teacher — and then we both lost it right there in the empty room. 🍂 Turns out the question was for someone else entirely, and we agreed between us that the rest stays a rumour in the staff room. ✨ Back at the desk re-reading notes I'll actually use tomorrow.\n\n#afterclass #teachinglife #storytime #autumnlight 📚",
+  "next_time": 1798977600,
+  "storage": "release",
+  "threads_caption": "The last row had just emptied and he came up the aisle with his phone in one hand and a plastic hanger in the other, and asked, very politely, if I would try it on. 📚 I told him, quite seriously, that I am his teacher — and then we both lost it right there in the empty room. 🍂 Turns out the question was for someone else entirely, and we agreed between us that the rest stays a rumour in the staff room. ✨ Back at the desk re-reading notes I'll actually use tomorrow.\n\n#afterclass",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
