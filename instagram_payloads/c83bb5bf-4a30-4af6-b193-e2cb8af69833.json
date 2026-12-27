@@ -1,0 +1,43 @@
+{
+  "compte": "influencer",
+  "pub_id": "c83bb5bf-4a30-4af6-b193-e2cb8af69833",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_05.jpg"
+  ],
+  "caption": "Character select energy is absolutely REAL today ✨ which number are you unlocking, 1 through 5? Drop it below before I pick for you 😏 #characterselect #stylegame #outfitcheck #marrakechvibes",
+  "next_time": 1799085600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_fb_reel_2572.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_story_slide_2572_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_c83bb5bf_slide_2572_05.jpg"
+  ],
+  "threads_caption": "Character select energy is absolutely REAL today ✨ which number are you unlocking, 1 through 5? Drop it below before I pick for you\n\n😏 #characterselect",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}

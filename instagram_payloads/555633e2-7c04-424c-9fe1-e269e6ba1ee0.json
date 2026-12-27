@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "555633e2-7c04-424c-9fe1-e269e6ba1ee0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_555633e2_video_2366.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i actually thought i was about to fall into the abyss! 😱😂 #paristreetart #funnyfail #opticalillusion",
+  "next_time": 1799056800,
+  "storage": "release",
+  "threads_caption": "i actually thought i was about to fall into the abyss!\n\n😱😂 #paristreetart",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
