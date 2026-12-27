@@ -1,0 +1,43 @@
+{
+  "compte": "university",
+  "pub_id": "4f71b8ea-ca1f-43d7-8e8f-ea33d4fe3911",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_05.jpg"
+  ],
+  "caption": "It's your favorite student here, and I honestly cannot choose a vibe today. 🎓✨ Which skin should I pick? 1 to 5? #unlocked #gamergirl #universitylife",
+  "next_time": 1799008200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_fb_reel_2774.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_story_slide_2774_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_4f71b8ea_slide_2774_05.jpg"
+  ],
+  "threads_caption": "It's your favorite student here, and I honestly cannot choose a vibe today. 🎓✨ Which skin should I pick? 1 to 5?\n\n#unlocked",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
