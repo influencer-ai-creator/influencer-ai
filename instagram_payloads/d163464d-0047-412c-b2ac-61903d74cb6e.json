@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "d163464d-0047-412c-b2ac-61903d74cb6e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_d163464d_video_19708.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A complete stranger just walked up to me in this boutique and asked if I'd try on something for him... 🤭 It ended with a very unexpected tour of the fitting rooms! ☀️✨\n\n#StTropez #SummerStyle #BoutiqueFinds",
+  "next_time": 1799004600,
+  "storage": "release",
+  "threads_caption": "A complete stranger just walked up to me in this boutique and asked if I'd try on something for him... 🤭 It ended with a very unexpected tour of the fitting rooms!\n\n☀️✨ #StTropez",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
