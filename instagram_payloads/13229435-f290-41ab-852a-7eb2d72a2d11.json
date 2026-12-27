@@ -1,0 +1,34 @@
+{
+  "compte": "influencer",
+  "pub_id": "13229435-f290-41ab-852a-7eb2d72a2d11",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_02.jpg"
+  ],
+  "caption": "A snowy mountain escape with a steaming hot bath. ❄️ I'm absolutely obsessed with this magic—it's the ultimate cozy vibe! ✨ #AlpineForest #SnowBath #CozyVibes",
+  "next_time": 1799143200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_fb_reel_2429.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_story_slide_2429_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_13229435_slide_2429_02.jpg"
+  ],
+  "threads_caption": "A snowy mountain escape with a steaming hot bath. ❄️ I'm absolutely obsessed with this magic—it's the ultimate cozy vibe!\n\n✨ #AlpineForest",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
