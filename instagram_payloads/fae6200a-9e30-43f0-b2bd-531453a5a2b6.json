@@ -1,0 +1,37 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "fae6200a-9e30-43f0-b2bd-531453a5a2b6",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_03.jpg"
+  ],
+  "caption": "Finally off shift. The city is humming beautifully tonight. 🌃 Deciding what to wear for a quick drink, which one is it? 💜 ✨",
+  "next_time": 1798963200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_fb_reel_2315.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_story_slide_2315_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_fae6200a_slide_2315_03.jpg"
+  ],
+  "threads_caption": "Finally off shift. The city is humming beautifully tonight. 🌃 Deciding what to wear for a quick drink, which one is it? 💜 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
