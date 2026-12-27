@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "0796865f-22b5-49e9-af80-88959365d444",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_0796865f_video_2339.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The fan at the end of the catwalk kicked up a full gust and caught my hair and strap edges in it 🌃 I laughed straight into the lens, pressing everything back for the close-ups 💜\nThen I turned for the back view, one quick look over my shoulder, and the room clicked like lightning ✨\n#RunwayAfterDark #ChromeLights #NightSwim",
+  "next_time": 1799080200,
+  "storage": "release",
+  "threads_caption": "The fan at the end of the catwalk kicked up a full gust and caught my hair and strap edges in it 🌃 I laughed straight into the lens, pressing everything back for the close-ups 💜\nThen I turned for the back view, one quick look over my shoulder, and the room clicked like lightning\n\n✨ #RunwayAfterDark",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
