@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "e49a15ab-b0b8-49d4-9993-2dc0a8cd5611",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e49a15ab_video_2194.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The rain never really stops here.\nIt feels like ice needles on my skin. 🌧️✨\nDo you like the view?",
+  "next_time": 1799049600,
+  "storage": "release",
+  "threads_caption": "The rain never really stops here.\nIt feels like ice needles on my skin. 🌧️✨\nDo you like the view?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
