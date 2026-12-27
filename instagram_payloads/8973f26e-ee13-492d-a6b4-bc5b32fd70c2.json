@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "8973f26e-ee13-492d-a6b4-bc5b32fd70c2",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_8973f26e_video_19721.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "“Honestly? I don't want the pizza. I just wanted to see you.”\n\nHe looked so surprised, but I think I've won him over a little bit more today. ☀️ 🌸 ✨\n\n#italy #summernights #amalficoast",
+  "next_time": 1798974000,
+  "storage": "release",
+  "threads_caption": "“Honestly? I don't want the pizza. I just wanted to see you.”\n\nHe looked so surprised, but I think I've won him over a little bit more today.\n\n☀️ 🌸 ✨ #italy",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
