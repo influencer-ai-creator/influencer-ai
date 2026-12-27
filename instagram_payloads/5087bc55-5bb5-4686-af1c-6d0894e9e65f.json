@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "5087bc55-5bb5-4686-af1c-6d0894e9e65f",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_5087bc55_video_2446.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just had a little 'chill' moment in the greenery 🌿 Someone tried to interrupt my peace, but I've got a few tricks up my sleeve. ✨ #BotanicalGarden #MagicMoments #StayChilled",
+  "next_time": 1798970400,
+  "storage": "release",
+  "threads_caption": "Just had a little 'chill' moment in the greenery 🌿 Someone tried to interrupt my peace, but I've got a few tricks up my sleeve.\n\n✨ #BotanicalGarden",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}

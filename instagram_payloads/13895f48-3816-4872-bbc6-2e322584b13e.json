@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "13895f48-3816-4872-bbc6-2e322584b13e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_13895f48_video_2144.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just another lap around the Bazaar.\nMy neighbors still think I'm a menace. 🏍️💨\nWho else is out tonight?",
+  "next_time": 1798993800,
+  "storage": "release",
+  "threads_caption": "Just another lap around the Bazaar.\nMy neighbors still think I'm a menace. 🏍️💨\nWho else is out tonight?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
