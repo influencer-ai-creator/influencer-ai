@@ -1,0 +1,31 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "f92dfc6b-e880-4cad-a8ae-ceb8351b38c3",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_slide_2306_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_slide_2306_01.jpg"
+  ],
+  "caption": "Just finished a long shift. Found this spot to watch the containers move. Which look is better, 1 or 2? 🌃 💜 ✨",
+  "next_time": 1799136000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_slide_2306_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_slide_2306_01.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_fb_reel_2306.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_story_slide_2306_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_f92dfc6b_slide_2306_01.jpg"
+  ],
+  "threads_caption": "Just finished a long shift. Found this spot to watch the containers move. Which look is better, 1 or 2? 🌃 💜 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
