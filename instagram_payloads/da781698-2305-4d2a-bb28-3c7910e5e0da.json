@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "da781698-2305-4d2a-bb28-3c7910e5e0da",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_da781698_video_2413.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He called out from the back room, “where are you going?” and I didn't even look up. “Just down to the market.” 🌃 That's all it was. The door closed, the light stayed on, and my heels did the rest. 💜 ✨ #nightcity #goingout #highlands #heels #glowfit #nocturnal",
+  "next_time": 1799166600,
+  "storage": "release",
+  "threads_caption": "He called out from the back room, “where are you going?” and I didn't even look up. “Just down to the market.” 🌃 That's all it was. The door closed, the light stayed on, and my heels did the rest.\n\n💜 ✨ #nightcity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
