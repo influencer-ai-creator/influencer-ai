@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "4665ea47-a838-45af-99f7-4c06ea312bd2",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_4665ea47_video_2459.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The actor came home and found me doing the housework on his set in my maid outfit! 🙈\n\n\"The laundry is done, now it's time for some... personal attention.\" ✨\n\n#SitcomLife #MaidMode #LaundryDay #BehindTheScenes",
+  "next_time": 1799172000,
+  "storage": "release",
+  "threads_caption": "The actor came home and found me doing the housework on his set in my maid outfit! 🙈\n\n\"The laundry is done, now it's time for some... personal attention.\"\n\n✨ #SitcomLife",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
