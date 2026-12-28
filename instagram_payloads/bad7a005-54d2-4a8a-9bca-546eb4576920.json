@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "bad7a005-54d2-4a8a-9bca-546eb4576920",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_bad7a005_video_2857.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "so the mirror in my room has started having opinions 🍂\nyou clean one thing properly and it takes that as an invitation ✨\nwhat is the most useless object you own that you absolutely refuse to throw out?",
+  "next_time": 1799094600,
+  "storage": "release",
+  "threads_caption": "so the mirror in my room has started having opinions 🍂\nyou clean one thing properly and it takes that as an invitation ✨\nwhat is the most useless object you own that you absolutely refuse to throw out?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
