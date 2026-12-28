@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "34406378-c024-49c8-8923-d087eb21a270",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_34406378_video_2708.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "holy shit\n\nher face when the gravity started leaking is sending me 😭\n\nwho else is going to survive this lab?",
+  "next_time": 1799181000,
+  "storage": "release",
+  "threads_caption": "holy shit\n\nher face when the gravity started leaking is sending me 😭\n\nwho else is going to survive this lab?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
