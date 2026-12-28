@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "9993527b-90bc-4e6a-b0a6-0a9a35d31bbd",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_9993527b_video_2824.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "i'm literally still staring at the wall.\n\nshe totally caught me staring lol 😭\n\nhow did she even do that?",
+  "next_time": 1799150400,
+  "storage": "release",
+  "threads_caption": "i'm literally still staring at the wall.\n\nshe totally caught me staring lol 😭\n\nhow did she even do that?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
