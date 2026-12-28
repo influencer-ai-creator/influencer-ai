@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "5eae255e-9577-440f-b400-738a8b40f128",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_5eae255e_video_19821.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Two seconds of calm, then the wind off the water shoves me sideways 🌸 Wine-red dress, salt in my curls, and a storm rolling in behind me — I'm not moving an inch ✨ #capfrehel #brittany #windmachine #summerstorm #coastallife",
+  "next_time": 1799060400,
+  "storage": "release",
+  "threads_caption": "Two seconds of calm, then the wind off the water shoves me sideways 🌸 Wine-red dress, salt in my curls, and a storm rolling in behind me — I'm not moving an inch\n\n✨ #capfrehel",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
