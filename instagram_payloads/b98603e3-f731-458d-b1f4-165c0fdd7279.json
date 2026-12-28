@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b98603e3-f731-458d-b1f4-165c0fdd7279",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b98603e3_video_19413.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Lost in the echoes of the desert. Finding my own oasis in the middle of these ancient stones. ✨🏜️ #Petra #DesertMagic #TravelGram",
+  "next_time": 1799091000,
+  "storage": "release",
+  "threads_caption": "Lost in the echoes of the desert. Finding my own oasis in the middle of these ancient stones.\n\n✨🏜️ #Petra",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
