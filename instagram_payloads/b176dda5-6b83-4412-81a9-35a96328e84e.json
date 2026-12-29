@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "b176dda5-6b83-4412-81a9-35a96328e84e",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_b176dda5_video_19455.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Havana has my heart today. 🇨🇺✨ #HavanaVibes #TravelDiaries",
+  "next_time": 1799177400,
+  "storage": "release",
+  "threads_caption": "Havana has my heart today.\n\n🇨🇺✨ #HavanaVibes",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
