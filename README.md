@@ -1,13 +1,13 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 29/12/2026 07:45:02
+✅ **Dernier run sans erreur** — 29/12/2026 08:05:46
 
-📦 **Total publiés historiquement :** 4849
+📦 **Total publiés historiquement :** 4850
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
 | :--- | :---: | :--- | :--- | :---: | :---: |
-| CYBERPUNK | **15** | 29/12 09:00 | 05/01 17:30 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_e2807a0a_video_2252.mp4' target='_blank'>🎬</a> |
+| CYBERPUNK | **14** | 29/12 17:30 | 05/01 17:30 | 7 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_0436d6f0_video_2087.mp4' target='_blank'>🎬</a> |
 | GRACE_STORY | **6** | 29/12 19:50 | 01/01 13:10 | ⚠️ **2 j** | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/grace_story_5f92568d_slide_249_01.jpg' width='50'> |
 | INFLUENCER | **15** | 29/12 11:00 | 05/01 19:00 | 7 j | <img src='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_fcc61413_slide_2155_01.jpg' width='50'> |
 | SUNDRESS | **13** | 29/12 12:00 | 04/01 20:30 | 6 j | <a href='https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_eaae44c2_video_19564.mp4' target='_blank'>🎬</a> |
