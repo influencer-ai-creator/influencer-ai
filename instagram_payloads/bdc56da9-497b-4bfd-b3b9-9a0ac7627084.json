@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "bdc56da9-497b-4bfd-b3b9-9a0ac7627084",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_bdc56da9_video_19565.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "When the beat drops, the world disappears. 🎤✨ Just me, my favorite track, and a whole lot of energy in my private sanctuary. Sometimes you just have to let it all out and dance like no one is watching! 🔥💃 #MusicLover #DanceItOut #HomeVibe #Mood",
+  "next_time": 1799146800,
+  "storage": "release",
+  "threads_caption": "When the beat drops, the world disappears. 🎤✨ Just me, my favorite track, and a whole lot of energy in my private sanctuary. Sometimes you just have to let it all out and dance like no one is watching!\n\n🔥💃 #MusicLover",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
