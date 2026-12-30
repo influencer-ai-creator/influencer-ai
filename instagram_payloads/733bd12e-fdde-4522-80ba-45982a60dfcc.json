@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "733bd12e-fdde-4522-80ba-45982a60dfcc",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_733bd12e_video_2605.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He asked, from the other room, where I was going dressed like this. I said: toothpaste. Corner shop. 😅 That's the entire plan, and yes, the outfit was picked before the errand existed. I gave him the little smile I always give right before I push the door open, plus the one loud noise at the end that he definitely heard 🤭✨ #gettingready #goingout #whatsingoes #lookoftheday #irl",
+  "next_time": 1799258400,
+  "storage": "release",
+  "threads_caption": "He asked, from the other room, where I was going dressed like this. I said: toothpaste. Corner shop. 😅 That's the entire plan, and yes, the outfit was picked before the errand existed. I gave him the little smile I always give right before I push the door open, plus the one loud noise at the end that he definitely heard\n\n🤭✨ #gettingready",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
