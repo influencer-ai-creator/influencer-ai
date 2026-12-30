@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "dfba1bd1-8731-4a8c-8b8c-88dba0bef145",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_dfba1bd1_video_19766.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was just walking along with the map, acting all normal, and then the whole street got very interesting. I’m still not sure whether to blush or laugh. 😏💋 #streetmoment #unexpected #flirty",
+  "next_time": 1799350200,
+  "storage": "release",
+  "threads_caption": "I was just walking along with the map, acting all normal, and then the whole street got very interesting. I’m still not sure whether to blush or laugh.\n\n😏💋 #streetmoment",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
