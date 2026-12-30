@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "7a27dc5a-6841-48fa-a3ba-6b275a00d0a3",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_7a27dc5a_video_2616.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "oops.\nthe classroom looks like a spider web exploded 🕸️💨\nshould i apologize or just hide?",
+  "next_time": 1799323200,
+  "storage": "release",
+  "threads_caption": "oops.\nthe classroom looks like a spider web exploded 🕸️💨\nshould i apologize or just hide?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
