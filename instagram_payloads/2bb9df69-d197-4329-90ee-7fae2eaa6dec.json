@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "2bb9df69-d197-4329-90ee-7fae2eaa6dec",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_2bb9df69_video_19823.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "borrowed a car for an evening drive… lost the cops on the switchbacks like it was nothing 🚗💨\n#GTA6 #GTAVI #GTA",
+  "next_time": 1799263800,
+  "storage": "release",
+  "threads_caption": "borrowed a car for an evening drive… lost the cops on the switchbacks like it was nothing\n\n🚗💨 #GTA6",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
