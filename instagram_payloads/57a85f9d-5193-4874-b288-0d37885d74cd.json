@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "57a85f9d-5193-4874-b288-0d37885d74cd",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_57a85f9d_video_2773.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger on campus gave me a quest and I'm honestly loving the reward... ✨💖\n\n#CampusQuest #UniversityLife #Surprise",
+  "next_time": 1799353800,
+  "storage": "release",
+  "threads_caption": "A stranger on campus gave me a quest and I'm honestly loving the reward...\n\n✨💖 #CampusQuest",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
