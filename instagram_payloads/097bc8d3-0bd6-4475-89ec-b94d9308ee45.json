@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "097bc8d3-0bd6-4475-89ec-b94d9308ee45",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_097bc8d3_video_2333.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Wrote the night off in one swing, level six. Deck's quiet again. 🌃 💜",
+  "next_time": 1799339400,
+  "storage": "release",
+  "threads_caption": "Wrote the night off in one swing, level six. Deck's quiet again. 🌃 💜",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
