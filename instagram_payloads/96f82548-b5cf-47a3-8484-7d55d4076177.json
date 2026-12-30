@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "96f82548-b5cf-47a3-8484-7d55d4076177",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_96f82548_video_2579.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "wiped the mirror and for exactly one second the mirror dressed me differently 🪞✨\nand then, while i just stood there, my reflection winked at the lens. i did not. it did.\ni'm going to pretend i saw nothing and so is everyone else 😅\n#mirrorbehaviour #homequietmagic #nofilter",
+  "next_time": 1799229600,
+  "storage": "release",
+  "threads_caption": "wiped the mirror and for exactly one second the mirror dressed me differently 🪞✨\nand then, while i just stood there, my reflection winked at the lens. i did not. it did.\ni'm going to pretend i saw nothing and so is everyone else\n\n😅 #mirrorbehaviour",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
