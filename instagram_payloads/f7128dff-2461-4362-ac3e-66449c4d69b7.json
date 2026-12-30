@@ -1,0 +1,37 @@
+{
+  "compte": "university",
+  "pub_id": "f7128dff-2461-4362-ac3e-66449c4d69b7",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_03.jpg"
+  ],
+  "caption": "My class has met in every age, from the Stone Age to the far future. 📚 🍂 ✨ In which age did my students look best? 1-4? #magicuniversity #history",
+  "next_time": 1799267400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_fb_reel_2809.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_story_slide_2809_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_f7128dff_slide_2809_03.jpg"
+  ],
+  "threads_caption": "My class has met in every age, from the Stone Age to the far future. 📚 🍂 ✨ In which age did my students look best? 1-4?\n\n#magicuniversity",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
