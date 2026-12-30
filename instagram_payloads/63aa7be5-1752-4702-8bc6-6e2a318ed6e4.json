@@ -1,0 +1,37 @@
+{
+  "compte": "university",
+  "pub_id": "63aa7be5-1752-4702-8bc6-6e2a318ed6e4",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_03.jpg"
+  ],
+  "caption": "Caught her being a literal goddess in Marine Bio today 🌊 Which pic is your fave? 1, 2, 3, or 4? #uni #campus",
+  "next_time": 1799236800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_fb_reel_2741.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_story_slide_2741_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_63aa7be5_slide_2741_03.jpg"
+  ],
+  "threads_caption": "Caught her being a literal goddess in Marine Bio today 🌊 Which pic is your fave? 1, 2, 3, or 4?\n\n#uni",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
