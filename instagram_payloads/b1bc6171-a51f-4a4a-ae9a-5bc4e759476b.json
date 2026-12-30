@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "b1bc6171-a51f-4a4a-ae9a-5bc4e759476b",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b1bc6171_video_2284.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Lost in the dusty heat of the Outer Rim. 🏜️\n\nHan Solo just handed me a token with the most charming smirk. 😉\n\n#StarWars",
+  "next_time": 1799344800,
+  "storage": "release",
+  "threads_caption": "Lost in the dusty heat of the Outer Rim. 🏜️\n\nHan Solo just handed me a token with the most charming smirk.\n\n😉 #StarWars",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
