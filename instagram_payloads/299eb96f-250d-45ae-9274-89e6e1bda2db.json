@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "299eb96f-250d-45ae-9274-89e6e1bda2db",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_299eb96f_video_19479.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Feeling like the queen of this jungle path today. 🌿✨ #BaliVibes #TropicalEscape #TravelDiaries",
+  "next_time": 1799319600,
+  "storage": "release",
+  "threads_caption": "Feeling like the queen of this jungle path today.\n\n🌿✨ #BaliVibes",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
