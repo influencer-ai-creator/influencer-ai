@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "8030b36f-fbf8-4a5f-8cec-b7451c5475b9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_8030b36f_video_2474.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger hit me with a snowball, and I had to show him who's boss!\n\nHe didn't see that coming! 😂❄️\n\n#Zermatt #SnowDay #SnowballFight #WinterVibes",
+  "next_time": 1799316000,
+  "storage": "release",
+  "threads_caption": "A stranger hit me with a snowball, and I had to show him who's boss!\n\nHe didn't see that coming!\n\n😂❄️ #Zermatt",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
