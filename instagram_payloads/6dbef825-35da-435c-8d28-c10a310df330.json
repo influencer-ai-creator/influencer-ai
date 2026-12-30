@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "6dbef825-35da-435c-8d28-c10a310df330",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_6dbef825_video_2410.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Same tiny favour, different stranger, every night. 🌃 💜 ✨",
+  "next_time": 1799222400,
+  "storage": "release",
+  "threads_caption": "Same tiny favour, different stranger, every night. 🌃 💜 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
