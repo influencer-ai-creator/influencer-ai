@@ -1,0 +1,37 @@
+{
+  "compte": "sundress",
+  "pub_id": "0539f9e0-da0a-4883-a04a-5278564a399d",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_03.jpg"
+  ],
+  "caption": "Checking into Santorini and I'm having such a hard time choosing. 🇬🇷 I need your help! Which one should I keep? 1, 2, 3, or 4?",
+  "next_time": 1799233200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_fb_reel_19485.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_story_slide_19485_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_0539f9e0_slide_19485_03.jpg"
+  ],
+  "threads_caption": "Checking into Santorini and I'm having such a hard time choosing. 🇬🇷 I need your help! Which one should I keep? 1, 2, 3, or 4?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
