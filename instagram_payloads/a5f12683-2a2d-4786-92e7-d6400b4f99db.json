@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "a5f12683-2a2d-4786-92e7-d6400b4f99db",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_a5f12683_video_2145.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Wiring up the station while the world spins.\nThe grease is a permanent accessory now. 🔌✨\nBetter view than your office?",
+  "next_time": 1799253000,
+  "storage": "release",
+  "threads_caption": "Wiring up the station while the world spins.\nThe grease is a permanent accessory now. 🔌✨\nBetter view than your office?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
