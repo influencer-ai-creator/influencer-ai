@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "8c7480fa-0472-4d0a-9167-6801cdf001c9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_8c7480fa_video_2317.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just trying to get the right frequency for my little light show, but some guy thought he could ruin the vibe. Oops. ✨ One little zap and he's history. Night city is spicy tonight. 🌃💜 #citylights #techvibe #nightowl",
+  "next_time": 1799308800,
+  "storage": "release",
+  "threads_caption": "Just trying to get the right frequency for my little light show, but some guy thought he could ruin the vibe. Oops. ✨ One little zap and he's history. Night city is spicy tonight.\n\n🌃💜 #citylights",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
