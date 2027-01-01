@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "682922e9-a1df-4aeb-81a8-426bd94cb4bd",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_682922e9_video_2864.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "One snap and the cape on my shoulders unfolded into two felt wings ✨ I have never been so fast to stand up out of my seat 🍂 Third year, last runway, and the little gown did exactly what I promised it would 📚\n\n#runway #schoolofmagic #endofyearshow #beforeandafter #copperhair #starsthread",
+  "next_time": 1799440200,
+  "storage": "release",
+  "threads_caption": "One snap and the cape on my shoulders unfolded into two felt wings ✨ I have never been so fast to stand up out of my seat 🍂 Third year, last runway, and the little gown did exactly what I promised it would\n\n📚 #runway",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}

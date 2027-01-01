@@ -1,0 +1,34 @@
+{
+  "compte": "influencer",
+  "pub_id": "b6b07d05-83a0-4ad8-9d0e-20376522c74c",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_02.jpg"
+  ],
+  "caption": "Golden hour vibes by the Arc de Triomphe. 🌅 Soaking in every bit of this. Which one is your fave, 1, 2, or 3? ✨ #ParisVibes #GoldenHour #TravelMoments",
+  "next_time": 1799402400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_fb_reel_2448.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_story_slide_2448_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_b6b07d05_slide_2448_02.jpg"
+  ],
+  "threads_caption": "Golden hour vibes by the Arc de Triomphe. 🌅 Soaking in every bit of this. Which one is your fave, 1, 2, or 3?\n\n✨ #ParisVibes",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}

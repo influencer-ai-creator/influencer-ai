@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "666ac3db-4b81-4b80-b3c4-a55fd43dd0d3",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_666ac3db_video_2706.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Practice makes perfect, but my instructor thinks I’m doing too much.\nTechnically, \"too much\" is my specialty. 🚀✨\nShould I try for a quadruple flip next time?",
+  "next_time": 1799409600,
+  "storage": "release",
+  "threads_caption": "Practice makes perfect, but my instructor thinks I’m doing too much.\nTechnically, \"too much\" is my specialty. 🚀✨\nShould I try for a quadruple flip next time?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
