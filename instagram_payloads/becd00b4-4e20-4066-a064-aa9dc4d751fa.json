@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "becd00b4-4e20-4066-a064-aa9dc4d751fa",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_becd00b4_video_2320.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I thought I was just grabbing a late-night snack with my guy... 🌃\nMy heart is still racing and my head is spinning. 💜✨\n#FoodStallRow #NightCity #Unexpected",
+  "next_time": 1799395200,
+  "storage": "release",
+  "threads_caption": "I thought I was just grabbing a late-night snack with my guy... 🌃\nMy heart is still racing and my head is spinning.\n\n💜✨ #FoodStallRow",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
