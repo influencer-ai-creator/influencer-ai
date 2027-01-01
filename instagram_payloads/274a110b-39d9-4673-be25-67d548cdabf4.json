@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "274a110b-39d9-4673-be25-67d548cdabf4",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_274a110b_video_2493.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I told him I didn't actually care about the pizza... 😜\n\nHe was so confused but honestly, the look on his face was worth it! ✨\n\n#berlinnights #lovelife #surpriserevelations #vibe",
+  "next_time": 1799431200,
+  "storage": "release",
+  "threads_caption": "I told him I didn't actually care about the pizza... 😜\n\nHe was so confused but honestly, the look on his face was worth it!\n\n✨ #berlinnights",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
