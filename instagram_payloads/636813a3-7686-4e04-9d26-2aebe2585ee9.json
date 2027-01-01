@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "636813a3-7686-4e04-9d26-2aebe2585ee9",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_636813a3_video_19639.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A stranger just gave me a quest at the vineyard and the reward is... ☀️🌸✨\n\n#mendoza #argentina #travel",
+  "next_time": 1799436600,
+  "storage": "release",
+  "threads_caption": "A stranger just gave me a quest at the vineyard and the reward is...\n\n☀️🌸✨ #mendoza",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
