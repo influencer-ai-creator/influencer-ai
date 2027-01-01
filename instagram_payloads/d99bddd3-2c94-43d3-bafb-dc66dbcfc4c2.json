@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "d99bddd3-2c94-43d3-bafb-dc66dbcfc4c2",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_d99bddd3_video_2274.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "City's dissolving... I never thought I'd see it from up here.",
+  "next_time": 1799425800,
+  "storage": "release",
+  "threads_caption": "City's dissolving... I never thought I'd see it from up here.",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
