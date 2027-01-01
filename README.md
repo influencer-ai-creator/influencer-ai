@@ -1,6 +1,6 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 31/12/2026 23:18:37
+✅ **Dernier run sans erreur** — 01/01/2027 00:25:59
 
 📦 **Total publiés historiquement :** 4874
 
