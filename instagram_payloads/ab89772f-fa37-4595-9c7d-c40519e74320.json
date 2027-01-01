@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "ab89772f-fa37-4595-9c7d-c40519e74320",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_ab89772f_video_19798.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I found out he had one photo open on his screen and hadn't moved all afternoon. So I came to say hello properly, lifted the phone out of his hands and let him keep looking. Just a lot closer. 🌸✨ #summertime #glasshouse #playful",
+  "next_time": 1799406000,
+  "storage": "release",
+  "threads_caption": "I found out he had one photo open on his screen and hadn't moved all afternoon. So I came to say hello properly, lifted the phone out of his hands and let him keep looking. Just a lot closer.\n\n🌸✨ #summertime",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
