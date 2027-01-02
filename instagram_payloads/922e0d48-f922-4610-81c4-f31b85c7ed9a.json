@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "922e0d48-f922-4610-81c4-f31b85c7ed9a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_922e0d48_video_19464.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just saw the Sky-Whale migrate through the spire. It’s like a dream in this city. 🌌✨ #CityOfLight #2093Vibes",
+  "next_time": 1799492400,
+  "storage": "release",
+  "threads_caption": "Just saw the Sky-Whale migrate through the spire. It’s like a dream in this city.\n\n🌌✨ #CityOfLight",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
