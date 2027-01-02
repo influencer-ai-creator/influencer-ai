@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "1f7b6e86-2714-40aa-bf98-30bd0c7cf2e0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_1f7b6e86_video_2876.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "caption: A guy from another class wound up and chucked a snowball at us three 🍂 We answered the only fair way: three armfuls, one shot each, and now there is a stranger-shaped lump on the lawn with one hand sticking out ✨ He wanted to make a point, we made a different one. Somebody bring a thermos, this side is warmer 📚 Aiming lessons to anyone interested, obviously free. #wintercampus #snowdaymood #studentlife",
+  "next_time": 1799613000,
+  "storage": "release",
+  "threads_caption": "caption: A guy from another class wound up and chucked a snowball at us three 🍂 We answered the only fair way: three armfuls, one shot each, and now there is a stranger-shaped lump on the lawn with one hand sticking out ✨ He wanted to make a point, we made a different one. Somebody bring a thermos, this side is warmer 📚 Aiming lessons to anyone interested, obviously free.\n\n#wintercampus",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}

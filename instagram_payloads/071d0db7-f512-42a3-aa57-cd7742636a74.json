@@ -1,0 +1,43 @@
+{
+  "compte": "university",
+  "pub_id": "071d0db7-f512-42a3-aa57-cd7742636a74",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_05.jpg"
+  ],
+  "caption": "Back in my own room at last, and the morning classes were freezing — I could see my breath over the chalk ✨ The school's heating runs on rumour rather than settings, so I came home with one candle lit, a cold inkwell and two heavy volumes left on the desk 📚 Notes on elemental correspondences everywhere, the rug doing nothing for the cold, and the quiet hour finally mine 🍂 This set goes further than my usual little teasing, so stay to the last photo ✨",
+  "next_time": 1799582400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_fb_reel_2916.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_story_slide_2916_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_071d0db7_slide_2916_05.jpg"
+  ],
+  "threads_caption": "Back in my own room at last, and the morning classes were freezing — I could see my breath over the chalk ✨ The school's heating runs on rumour rather than settings, so I came home with one candle lit, a cold inkwell and two heavy volumes left on the desk 📚 Notes on elemental correspondences everywhere, the rug doing nothing for the cold, and the quiet hour finally mine 🍂 This set goes further than my usual little teasing, so stay to the last photo ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
