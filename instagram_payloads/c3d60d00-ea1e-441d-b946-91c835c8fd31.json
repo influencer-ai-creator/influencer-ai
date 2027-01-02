@@ -1,0 +1,43 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "c3d60d00-ea1e-441d-b946-91c835c8fd31",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_05.jpg"
+  ],
+  "caption": "Up here it's warm, out there down the street it's freezing. 🌃 Six rounds tonight, phone propped on the crate, lamp on. 💜 ✨",
+  "next_time": 1799568000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_fb_reel_2405.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_story_slide_2405_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_02.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_03.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_04.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_c3d60d00_slide_2405_05.jpg"
+  ],
+  "threads_caption": "Up here it's warm, out there down the street it's freezing. 🌃 Six rounds tonight, phone propped on the crate, lamp on. 💜 ✨",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
