@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "a6123de1-8630-4bfe-a747-3c3200996c35",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_a6123de1_video_2090.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just one more polish before it's all over.",
+  "next_time": 1799481600,
+  "storage": "release",
+  "threads_caption": "Just one more polish before it's all over.",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}

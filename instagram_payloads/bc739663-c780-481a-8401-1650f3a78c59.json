@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "bc739663-c780-481a-8401-1650f3a78c59",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_bc739663_video_2318.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "When the beat hits, I’m in my own world 🎤✨ Nothing but me and my favorite tracks in this gorgeous hotel suite. Just letting the music take over! 💃🔥 #HomeConcert #HotelLife #MusicLover #DanceItOut",
+  "next_time": 1799488800,
+  "storage": "release",
+  "threads_caption": "When the beat hits, I’m in my own world 🎤✨ Nothing but me and my favorite tracks in this gorgeous hotel suite. Just letting the music take over!\n\n💃🔥 #HomeConcert",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
