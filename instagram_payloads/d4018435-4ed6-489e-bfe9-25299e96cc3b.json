@@ -1,0 +1,34 @@
+{
+  "compte": "university",
+  "pub_id": "d4018435-4ed6-489e-bfe9-25299e96cc3b",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_02.jpg"
+  ],
+  "caption": "Winter evening at my school of magic, the bath is kept hot by our spell. ❄️✨ So warm and cozy. #magiclife #wintervibes #mystical #schoolofmagic",
+  "next_time": 1799496000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_00.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_fb_reel_2838.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_story_slide_2838_00.mp4",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_01.jpg",
+    "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_d4018435_slide_2838_02.jpg"
+  ],
+  "threads_caption": "Winter evening at my school of magic, the bath is kept hot by our spell. ❄️✨ So warm and cozy.\n\n#magiclife",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
