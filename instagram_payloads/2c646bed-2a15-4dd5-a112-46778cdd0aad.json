@@ -1,0 +1,19 @@
+{
+  "compte": "university",
+  "pub_id": "2c646bed-2a15-4dd5-a112-46778cdd0aad",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/university_2c646bed_video_2744.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "oops...\nher hat really did not want to stay on today 🌪️😂\ntell me i'm not the only one who's scared of her wind magic.",
+  "next_time": 1799526600,
+  "storage": "release",
+  "threads_caption": "oops...\nher hat really did not want to stay on today 🌪️😂\ntell me i'm not the only one who's scared of her wind magic.",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      22,
+      13
+    ],
+    "timezone": ""
+  }
+}
