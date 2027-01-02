@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "67eced78-b4c3-4751-8490-761519dc135a",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_67eced78_video_2255.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just trying to get my nutrients before the shift starts.\nThe dispenser had other plans for my outfit today. 🍊✨\nHas your tech ever betrayed you like this?",
+  "next_time": 1799654400,
+  "storage": "release",
+  "threads_caption": "Just trying to get my nutrients before the shift starts.\nThe dispenser had other plans for my outfit today. 🍊✨\nHas your tech ever betrayed you like this?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
