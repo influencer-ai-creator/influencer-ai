@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "622479ea-e5bb-423a-80e5-02afdaf1ea1d",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_622479ea_video_2208.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "rooftop terrace until i caught her eyes.\nshe was explaining the best way to bypass the sector gates 🏙️.\nwhat do you think she was saying?",
+  "next_time": 1799512200,
+  "storage": "release",
+  "threads_caption": "rooftop terrace until i caught her eyes.\nshe was explaining the best way to bypass the sector gates 🏙️.\nwhat do you think she was saying?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
