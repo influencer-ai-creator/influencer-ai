@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk",
+  "pub_id": "7113d211-47cc-4d7c-99f2-e8c4a782e6eb",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/cyberpunk_7113d211_video_2332.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Came down to hang up one single shirt.\nthe washing line on my street has never once agreed with that plan 🧺💨\nbe honest — what's the dumbest thing your corner of the city has thrown at you today?",
+  "next_time": 1799598600,
+  "storage": "release",
+  "threads_caption": "Came down to hang up one single shirt.\nthe washing line on my street has never once agreed with that plan 🧺💨\nbe honest — what's the dumbest thing your corner of the city has thrown at you today?",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      18,
+      9
+    ],
+    "timezone": ""
+  }
+}
