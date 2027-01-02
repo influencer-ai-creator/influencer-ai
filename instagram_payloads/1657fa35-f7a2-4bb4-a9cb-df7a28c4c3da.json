@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "1657fa35-f7a2-4bb4-a9cb-df7a28c4c3da",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_1657fa35_video_2515.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "First day, first tiny dress-code rebellion. The office looks a little brighter now, obviously. ☀️ #FirstDay #OfficeFit #OOTD",
+  "next_time": 1799575200,
+  "storage": "release",
+  "threads_caption": "First day, first tiny dress-code rebellion. The office looks a little brighter now, obviously.\n\n☀️ #FirstDay",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
