@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "892ab34b-9557-48ed-837d-465aa912e100",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_892ab34b_video_2597.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "filmed from the far side of a busy taproom while i was waiting for a table — the second she spotted the phone, her eyebrows just went up 🍺\nmy guess is she was telling her friend about the awful thing that happened to her at work last week and how badly it went, and her friend keeps jumping in 🤷‍♀️\nwhat do you think she was actually saying?\n#taproom #brewerynight #friendsout #nightout #citylife",
+  "next_time": 1799517600,
+  "storage": "release",
+  "threads_caption": "filmed from the far side of a busy taproom while i was waiting for a table — the second she spotted the phone, her eyebrows just went up 🍺\nmy guess is she was telling her friend about the awful thing that happened to her at work last week and how badly it went, and her friend keeps jumping in 🤷‍♀️\nwhat do you think she was actually saying?\n\n#taproom",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
