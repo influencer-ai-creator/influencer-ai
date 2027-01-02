@@ -1,0 +1,19 @@
+{
+  "compte": "influencer",
+  "pub_id": "333d4238-2ccf-42e7-b2be-beb00581b5cb",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/influencer_333d4238_video_2455.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My heart is still racing after that... I'm literally speechless. \n\nTurns out, some moments are just meant to be wilder than planned! 😳✨\n\n#PositanoVibes #UnexpectedMoments #ItalyTravel",
+  "next_time": 1799604000,
+  "storage": "release",
+  "threads_caption": "My heart is still racing after that... I'm literally speechless. \n\nTurns out, some moments are just meant to be wilder than planned!\n\n😳✨ #PositanoVibes",
+  "schedule": {
+    "delay_hours": 8.0,
+    "quiet_hours": [
+      20,
+      11
+    ],
+    "timezone": ""
+  }
+}
