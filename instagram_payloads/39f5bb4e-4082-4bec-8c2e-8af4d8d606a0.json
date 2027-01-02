@@ -1,0 +1,19 @@
+{
+  "compte": "sundress",
+  "pub_id": "39f5bb4e-4082-4bec-8c2e-8af4d8d606a0",
+  "media_url": "https://github.com/influencer-ai-creator/influencer-ai/releases/download/media-storage/sundress_39f5bb4e_video_19450.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just witnessed the royal war-elephant marching through the armory. Such a majestic, powerful beast! 🐘✨ #fantasyworld #kingdomlife",
+  "next_time": 1799523000,
+  "storage": "release",
+  "threads_caption": "Just witnessed the royal war-elephant marching through the armory. Such a majestic, powerful beast!\n\n🐘✨ #fantasyworld",
+  "schedule": {
+    "delay_hours": 8.5,
+    "quiet_hours": [
+      21,
+      12
+    ],
+    "timezone": ""
+  }
+}
